@@ -15,7 +15,7 @@
       "href": "#my-stack-02"
     },
     {
-      "text": "An EU AI labelling duty starts 2 December and may cover clients&#x27; own Company-GPTs; read the rule before advising anyone.",
+      "text": "An EU AI labelling duty starts 2 December and may cover clients' own Company-GPTs; read the rule before advising anyone.",
       "href": "#work-02"
     }
   ],
@@ -53,7 +53,7 @@
           "featured": false,
           "tag": "Policy",
           "headline": "Anthropic delays next pretraining by six weeks and pauses some top-model releases",
-          "lede": "Per Dario Amodei&#x27;s essay, new top models may reach users later; no product or date is named and nothing is Germany-specific.",
+          "lede": "Per Dario Amodei's essay, new top models may reach users later; no product or date is named and nothing is Germany-specific.",
           "detail": "Pretraining of the next generation moves from November to January and may slip further. Anthropic also restricted full internal deployment of a new top model and set a 14-day rule: a fresh frontier model is not used to improve future models for 14 days. Amodei asks for laws including a 60 to 90 day waiting period and government power to block risky releases.\nWhy it matters: Your Claude Max and Sopra access run on current models; the release cadence you plan around may slow.\nAction: Nothing to change. Do not plan work around a new Claude model arriving soon.\nTake: Part safety decision, part lobbying for rules that bind all labs, just after the IPO closed (20 Nov). The source names no concrete delay for any product, so treat \"later\" as unknown.\nYour plans: Claude Max and Sopra Claude access: no change today.",
           "sources": []
         },
@@ -90,7 +90,7 @@
           "num": 1,
           "featured": false,
           "tag": "Tooling",
-          "headline": "xAI&#x27;s SpaceXSI merges Cursor into Grok Build; terminal agent takes Anthropic and Google models",
+          "headline": "xAI's SpaceXSI merges Cursor into Grok Build; terminal agent takes Anthropic and Google models",
           "lede": "Desktop app is on grok.com; the source gives no prices and no information for Germany or the EU.",
           "detail": "Cursor becomes the Grok Build desktop app and the old Grok Build TUI becomes its terminal counterpart. Cursor users in Slack or GitHub are to move to Build from 7 December. New: multiplayer projects, hosted apps, computer use on local machines or cloud VMs. No open-weight model is involved.\nWhy it matters: A direct competitor to Claude Code that can run Claude models, so it matters for client tool comparisons.\nAction: Ignore for now. If you test it, check where data is processed before pointing it at work repositories.\nTake: This competes with Claude Code on the harness, not the model. Without pricing there is nothing to judge.\nYour plans: Not included in Claude Max, Google AI Pro, Microsoft 365 or Sopra access; price not published.",
           "sources": []
@@ -108,9 +108,9 @@
           "num": 1,
           "featured": false,
           "tag": "Voice",
-          "headline": "Google&#x27;s Gemma Translator: offline speech translation on a Raspberry Pi 5 (8 GB)",
+          "headline": "Google's Gemma Translator: offline speech translation on a Raspberry Pi 5 (8 GB)",
           "lede": "Runs fully local, no cloud; a Google Creative Lab demo, not a product, so there is no German availability question.",
-          "detail": "Pipeline: Moonshine speech-to-text, Gemma 4 E2B for translation, Moonshine-Voice for speech output, on Google&#x27;s LiteRT-LM runtime. Reported figures: about 1.5 GB peak RAM, roughly 99 tokens/s prefill and 9 tokens/s decode; Google claims about 300 words per minute.\nWhy it matters: A template for a small voice pipeline in your homelab, and a data point on what E2B-class models can do on tiny hardware.\nAction: If you have a spare Pi 5, look at the project repository linked from the heise article. Otherwise skip.\nTake: Neat demo. The source does not state the licence and does not mention Ollama, so do not build on it yet.\nYour plans: Local only.",
+          "detail": "Pipeline: Moonshine speech-to-text, Gemma 4 E2B for translation, Moonshine-Voice for speech output, on Google's LiteRT-LM runtime. Reported figures: about 1.5 GB peak RAM, roughly 99 tokens/s prefill and 9 tokens/s decode; Google claims about 300 words per minute.\nWhy it matters: A template for a small voice pipeline in your homelab, and a data point on what E2B-class models can do on tiny hardware.\nAction: If you have a spare Pi 5, look at the project repository linked from the heise article. Otherwise skip.\nTake: Neat demo. The source does not state the licence and does not mention Ollama, so do not build on it yet.\nYour plans: Local only.",
           "sources": []
         }
       ]
@@ -156,7 +156,7 @@
           "tag": "Rollout",
           "headline": "Claude projects beta for Team and Enterprise; on by default for Team orgs on 9 December",
           "lede": "Owners can switch it on in Organization settings; Team organisations get it on 9 Dec unless an owner selects \"Keep disabled\". The note names no regional limit.",
-          "detail": "The new version of projects lets users give Claude a series of related work within one conversation. It is a beta.\nWhy it matters: Sopra is introducing Claude Enterprise, so you will probably see it there, and Team clients get it switched on automatically.\nAction: For a Team client: decide before 9 Dec whether to keep it disabled. Ask Sopra&#x27;s rollout owner whether it is on.\nTake: Default-on for a beta is the catch. Data handling and works-council questions should be settled first.\nYour plans: Team and Enterprise only (Sopra, if on Enterprise); not Claude Max.",
+          "detail": "The new version of projects lets users give Claude a series of related work within one conversation. It is a beta.\nWhy it matters: Sopra is introducing Claude Enterprise, so you will probably see it there, and Team clients get it switched on automatically.\nAction: For a Team client: decide before 9 Dec whether to keep it disabled. Ask Sopra's rollout owner whether it is on.\nTake: Default-on for a beta is the catch. Data handling and works-council questions should be settled first.\nYour plans: Team and Enterprise only (Sopra, if on Enterprise); not Claude Max.",
           "sources": []
         },
         {
@@ -164,7 +164,7 @@
           "num": 2,
           "featured": false,
           "tag": "Regulation",
-          "headline": "AI labelling duty starts 2 December: a client&#x27;s own Company-GPT may make it a provider",
+          "headline": "AI labelling duty starts 2 December: a client's own Company-GPT may make it a provider",
           "lede": "EU rule, so it applies in Germany. The teaser says companies with their own GPT or a logo-branded website chatbot may be hit; the duties are behind a paywall.",
           "detail": "I could not read which provision this is, what the duties are or the penalties. The free text only says the duty so far sounded like it was for OpenAI, Anthropic and Google.\nWhy it matters: Clients rolling out internal copilots may suddenly count as providers.\nAction: Read the full article and the legal text before telling any client. Ask which provision applies.\nTake: Do not repeat this to a client yet. The free part does not say enough.",
           "sources": []
@@ -176,7 +176,7 @@
           "tag": "Regulation",
           "headline": "Digital Omnibus: about 100 groups ask Parliament to reject GDPR changes for AI",
           "lede": "Not law yet: the Council has its position and the European Parliament is still deliberating; it would apply in Germany if passed.",
-          "detail": "Critics say companies could use personal data for AI more easily under \"legitimate interest\", reuse data for other purposes, and that protection for sensitive and pseudonymised data and access rights would weaken. Signatories include EDRi, noyb, BEUC, vzbv and AlgorithmWatch. The open letter is dated 19 Nov 2026.\nWhy it matters: GDPR positions matter for client AI projects, including utilities and works-council talks.\nAction: Do not change client advice. Track the Parliament vote.\nTake: An advocacy letter: this is the critics&#x27; reading, not the final text.",
+          "detail": "Critics say companies could use personal data for AI more easily under \"legitimate interest\", reuse data for other purposes, and that protection for sensitive and pseudonymised data and access rights would weaken. Signatories include EDRi, noyb, BEUC, vzbv and AlgorithmWatch. The open letter is dated 19 Nov 2026.\nWhy it matters: GDPR positions matter for client AI projects, including utilities and works-council talks.\nAction: Do not change client advice. Track the Parliament vote.\nTake: An advocacy letter: this is the critics' reading, not the final text.",
           "sources": []
         }
       ]
@@ -193,7 +193,7 @@
           "featured": false,
           "tag": "Security",
           "headline": "Rumoured AI crypto result: Claude finding on lattice schemes (ML-KEM) reportedly due this week",
-          "lede": "Unconfirmed: it rests on a paper title and one researcher&#x27;s claim. Nothing is published, and today&#x27;s traffic is reportedly not affected.",
+          "lede": "Unconfirmed: it rests on a paper title and one researcher's claim. Nothing is published, and today's traffic is reportedly not affected.",
           "detail": "Nadim Kobeissi says Claude found it by prompting; Jack Cable says the title names ML-KEM, Falcon and ML-DSA and that an attacker with a quantum computer is meant. Separately, Nature reported unconfirmed RSA-factoring rumours. A 21-expert Cryptography Incident Review Group announced a statement, and Scott Aaronson says labs will publish a theoretical advance with no immediate danger.\nWhy it matters: Post-quantum migration plans for clients, especially critical infrastructure, depend on ML-KEM.\nAction: Wait for the CIRG statement and the paper. Do not change any PQC roadmap yet.\nTake: Hold. Credible names, zero evidence so far.",
           "sources": []
         },
@@ -203,7 +203,7 @@
           "featured": false,
           "tag": "Policy",
           "headline": "EU industrial AI blueprint: 36 GW of compute by 2030 and a frontier model by end of 2028",
-          "lede": "A recommendation to the Commission by envoy Jim Hagemann Snabe&#x27;s team, not a decision and not funded.",
+          "lede": "A recommendation to the Commission by envoy Jim Hagemann Snabe's team, not a decision and not funded.",
           "detail": "The roughly 300-page paper targets a 15% share of global AI compute by 2030, up from under 5%, meaning 1 to 2 GW today to about 36 GW. It wants a European model at most six months behind the leaders, estimated at 13 to 23 billion euros. heise is sceptical about the targets and says the funding proposals are vague.\nWhy it matters: Sovereignty arguments will show up in your German client conversations.\nAction: Use it as a signal only.\nTake: Targets without money. Compare with the last missed EU goals.",
           "sources": []
         },
