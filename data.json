@@ -55,7 +55,13 @@
           "headline": "Anthropic delays next pretraining by six weeks and pauses some top-model releases",
           "lede": "Per Dario Amodei's essay, new top models may reach users later; no product or date is named and nothing is Germany-specific.",
           "detail": "Pretraining of the next generation moves from November to January and may slip further. Anthropic also restricted full internal deployment of a new top model and set a 14-day rule: a fresh frontier model is not used to improve future models for 14 days. Amodei asks for laws including a 60 to 90 day waiting period and government power to block risky releases.\nWhy it matters: Your Claude Max and Sopra access run on current models; the release cadence you plan around may slow.\nAction: Nothing to change. Do not plan work around a new Claude model arriving soon.\nTake: Part safety decision, part lobbying for rules that bind all labs, just after the IPO closed (20 Nov). The source names no concrete delay for any product, so treat \"later\" as unknown.\nYour plans: Claude Max and Sopra Claude access: no change today.",
-          "sources": []
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/",
+              "date": "30.11.2026"
+            }
+          ]
         },
         {
           "id": "my-stack-02",
@@ -65,7 +71,13 @@
           "headline": "Verbraucherzentrale Niedersachsen warns Anthropic and OpenAI over price-change clauses",
           "lede": "The consumer group says Anthropic may change prices at its own discretion and some plans are advertised without tax; neither company had commented (heise, 30 Nov).",
           "detail": "The warning also criticises that neither imprint names an authorised representative. Verbraucherzentrale Brandenburg is already suing OpenAI over pricing. OpenAI plans to merge Chat and Work in ChatGPT Plus and move to token billing, with unclear effects on quotas.\nWhy it matters: You pay for Claude Max from Germany; a successful challenge could limit one-sided price and limit changes in your contract.\nAction: Nothing to do. Keep your invoices; do not switch plans over this.\nTake: A warning letter is not a ruling and these cases take months. Useful signal for client contract reviews, not for your own subscription today.\nYour plans: Claude Max.",
-          "sources": []
+          "sources": [
+            {
+              "name": "heise KI-Update",
+              "url": "https://www.heise.de/news/KI-Update-kompakt-Verbraucherschutz-Humanity-s-First-Exam-Siri-AI-Gaming-11539087.html",
+              "date": "30.11.2026"
+            }
+          ]
         },
         {
           "id": "my-stack-03",
@@ -75,7 +87,13 @@
           "headline": "Google lets you keep Search history on and still opt out of AI training",
           "lede": "Rollout is worldwide \"over the coming months\"; heise does not confirm a date or any difference for Germany.",
           "detail": "Until now the only way to keep Search, Maps and Shopping activity out of generative-AI training was to turn history off entirely. Google gave no reason for the change and announced it in a short blog post on 30 Nov. In mid-November the Gemini app already got a training opt-out and longer chat retention.\nWhy it matters: Your Google AI Pro plan is family-shared, so the setting applies per family member account.\nAction: When the toggle appears, switch training use off and keep history on. Check the Gemini app setting now.\nTake: A retreat under legal pressure. Verify the toggle works, do not assume.\nYour plans: Free, part of the Google account (Google AI Pro).",
-          "sources": []
+          "sources": [
+            {
+              "name": "heise",
+              "url": "https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html",
+              "date": "30.11.2026"
+            }
+          ]
         }
       ]
     },
@@ -93,7 +111,13 @@
           "headline": "xAI's SpaceXSI merges Cursor into Grok Build; terminal agent takes Anthropic and Google models",
           "lede": "Desktop app is on grok.com; the source gives no prices and no information for Germany or the EU.",
           "detail": "Cursor becomes the Grok Build desktop app and the old Grok Build TUI becomes its terminal counterpart. Cursor users in Slack or GitHub are to move to Build from 7 December. New: multiplayer projects, hosted apps, computer use on local machines or cloud VMs. No open-weight model is involved.\nWhy it matters: A direct competitor to Claude Code that can run Claude models, so it matters for client tool comparisons.\nAction: Ignore for now. If you test it, check where data is processed before pointing it at work repositories.\nTake: This competes with Claude Code on the harness, not the model. Without pricing there is nothing to judge.\nYour plans: Not included in Claude Max, Google AI Pro, Microsoft 365 or Sopra access; price not published.",
-          "sources": []
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.de/spacexsi-vereint-cursor-und-bisherige-ki-coding-tools-unter-der-neuen-marke-grok-build/",
+              "date": "30.11.2026"
+            }
+          ]
         }
       ]
     },
@@ -111,7 +135,13 @@
           "headline": "Google's Gemma Translator: offline speech translation on a Raspberry Pi 5 (8 GB)",
           "lede": "Runs fully local, no cloud; a Google Creative Lab demo, not a product, so there is no German availability question.",
           "detail": "Pipeline: Moonshine speech-to-text, Gemma 4 E2B for translation, Moonshine-Voice for speech output, on Google's LiteRT-LM runtime. Reported figures: about 1.5 GB peak RAM, roughly 99 tokens/s prefill and 9 tokens/s decode; Google claims about 300 words per minute.\nWhy it matters: A template for a small voice pipeline in your homelab, and a data point on what E2B-class models can do on tiny hardware.\nAction: If you have a spare Pi 5, look at the project repository linked from the heise article. Otherwise skip.\nTake: Neat demo. The source does not state the licence and does not mention Ollama, so do not build on it yet.\nYour plans: Local only.",
-          "sources": []
+          "sources": [
+            {
+              "name": "heise",
+              "url": "https://www.heise.de/ratgeber/Offline-KI-Uebersetzer-11537922.html",
+              "date": "30.11.2026"
+            }
+          ]
         }
       ]
     },
@@ -129,7 +159,13 @@
           "headline": "GitHub weekly trending: Stitch skills, last30days skill, Claude trading skills, n8n nod",
           "lede": "All are open source and the skills work with Claude Code; star figures come from the GitHub weekly trending page of 1 Dec.",
           "detail": "google-labs-code/stitch-skills: 14,953 stars (+2,555 this week), skills for the Stitch MCP server, usable with Claude Code, Gemini CLI and Cursor. mvanhorn/last30days-skill: 78,372 (+4,887), researches a topic across Reddit, X, YouTube, HN, Polymarket and the web. tradermonty/claude-trading-skills: 9,258 (+1,300), Claude Code skills for equity analysis. n8n-io/nod: 5,730 (+2,264), a personal agent that runs on your machine with a model you choose.\nWhy it matters: Skills now work across tools, and nod is a candidate for your Ollama setup.\nAction: Read the skill files before installing any of them. Test nod against a local Ollama model only if its docs list Ollama; the trending page does not say.\nTake: Stars measure attention, not quality. The trading skills are a hobby toy, not a basis for decisions.\nYour plans: Skills run inside Claude Code under Claude Max; nod is free and local, model cost depends on your choice.",
-          "sources": []
+          "sources": [
+            {
+              "name": "GitHub Trending",
+              "url": "https://github.com/trending?since=weekly",
+              "date": "01.12.2026"
+            }
+          ]
         },
         {
           "id": "community-02",
@@ -139,7 +175,13 @@
           "headline": "Ubuntu builds a local-first AI launcher; first installable version planned for January 2027",
           "lede": "Not available yet; the Ubuntu release is not named and no model or hardware requirement is given.",
           "detail": "Search and app launching work without AI. AI features must be switched on explicitly, run on local models by default and sit in a sandbox. Large models are not part of the default install. Control is by keyboard and voice. Canonical announced it in the Ubuntu forum.\nWhy it matters: Relevant if your homelab or laptop runs Ubuntu and you want local assistants without a cloud.\nAction: Wait. Watch the Ubuntu forum for the January test version.\nTake: Right direction, but until models and hardware are named it is an announcement only.\nYour plans: Free, local only.",
-          "sources": []
+          "sources": [
+            {
+              "name": "heise",
+              "url": "https://www.heise.de/news/Ubuntu-baut-lokalen-KI-Launcher-11543189.html",
+              "date": "30.11.2026"
+            }
+          ]
         }
       ]
     },
@@ -157,7 +199,13 @@
           "headline": "Claude projects beta for Team and Enterprise; on by default for Team orgs on 9 December",
           "lede": "Owners can switch it on in Organization settings; Team organisations get it on 9 Dec unless an owner selects \"Keep disabled\". The note names no regional limit.",
           "detail": "The new version of projects lets users give Claude a series of related work within one conversation. It is a beta.\nWhy it matters: Sopra is introducing Claude Enterprise, so you will probably see it there, and Team clients get it switched on automatically.\nAction: For a Team client: decide before 9 Dec whether to keep it disabled. Ask Sopra's rollout owner whether it is on.\nTake: Default-on for a beta is the catch. Data handling and works-council questions should be settled first.\nYour plans: Team and Enterprise only (Sopra, if on Enterprise); not Claude Max.",
-          "sources": []
+          "sources": [
+            {
+              "name": "Claude release notes",
+              "url": "https://support.claude.com/en/articles/12138966-release-notes",
+              "date": "30.11.2026"
+            }
+          ]
         },
         {
           "id": "work-02",
@@ -167,7 +215,13 @@
           "headline": "AI labelling duty starts 2 December: a client's own Company-GPT may make it a provider",
           "lede": "EU rule, so it applies in Germany. The teaser says companies with their own GPT or a logo-branded website chatbot may be hit; the duties are behind a paywall.",
           "detail": "I could not read which provision this is, what the duties are or the penalties. The free text only says the duty so far sounded like it was for OpenAI, Anthropic and Google.\nWhy it matters: Clients rolling out internal copilots may suddenly count as providers.\nAction: Read the full article and the legal text before telling any client. Ask which provision applies.\nTake: Do not repeat this to a client yet. The free part does not say enough.",
-          "sources": []
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.de/ki-pro/ki-kennzeichnung-ab-2-dezember-wann-euer-company-gpt-euch-zum-anbieter-macht/",
+              "date": "30.11.2026"
+            }
+          ]
         },
         {
           "id": "work-03",
@@ -177,7 +231,13 @@
           "headline": "Digital Omnibus: about 100 groups ask Parliament to reject GDPR changes for AI",
           "lede": "Not law yet: the Council has its position and the European Parliament is still deliberating; it would apply in Germany if passed.",
           "detail": "Critics say companies could use personal data for AI more easily under \"legitimate interest\", reuse data for other purposes, and that protection for sensitive and pseudonymised data and access rights would weaken. Signatories include EDRi, noyb, BEUC, vzbv and AlgorithmWatch. The open letter is dated 19 Nov 2026.\nWhy it matters: GDPR positions matter for client AI projects, including utilities and works-council talks.\nAction: Do not change client advice. Track the Parliament vote.\nTake: An advocacy letter: this is the critics' reading, not the final text.",
-          "sources": []
+          "sources": [
+            {
+              "name": "heise",
+              "url": "https://www.heise.de/news/Digitaler-Omnibus-Buendnis-warnt-vor-massiven-Einschnitten-in-Privatsphaere-11541286.html",
+              "date": "30.11.2026"
+            }
+          ]
         }
       ]
     },
@@ -195,7 +255,18 @@
           "headline": "Rumoured AI crypto result: Claude finding on lattice schemes (ML-KEM) reportedly due this week",
           "lede": "Unconfirmed: it rests on a paper title and one researcher's claim. Nothing is published, and today's traffic is reportedly not affected.",
           "detail": "Nadim Kobeissi says Claude found it by prompting; Jack Cable says the title names ML-KEM, Falcon and ML-DSA and that an attacker with a quantum computer is meant. Separately, Nature reported unconfirmed RSA-factoring rumours. A 21-expert Cryptography Incident Review Group announced a statement, and Scott Aaronson says labs will publish a theoretical advance with no immediate danger.\nWhy it matters: Post-quantum migration plans for clients, especially critical infrastructure, depend on ML-KEM.\nAction: Wait for the CIRG statement and the paper. Do not change any PQC roadmap yet.\nTake: Hold. Credible names, zero evidence so far.",
-          "sources": []
+          "sources": [
+            {
+              "name": "heise",
+              "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html",
+              "date": "30.11.2026"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/",
+              "date": "30.11.2026"
+            }
+          ]
         },
         {
           "id": "big-picture-02",
@@ -205,7 +276,13 @@
           "headline": "EU industrial AI blueprint: 36 GW of compute by 2030 and a frontier model by end of 2028",
           "lede": "A recommendation to the Commission by envoy Jim Hagemann Snabe's team, not a decision and not funded.",
           "detail": "The roughly 300-page paper targets a 15% share of global AI compute by 2030, up from under 5%, meaning 1 to 2 GW today to about 36 GW. It wants a European model at most six months behind the leaders, estimated at 13 to 23 billion euros. heise is sceptical about the targets and says the funding proposals are vague.\nWhy it matters: Sovereignty arguments will show up in your German client conversations.\nAction: Use it as a signal only.\nTake: Targets without money. Compare with the last missed EU goals.",
-          "sources": []
+          "sources": [
+            {
+              "name": "heise",
+              "url": "https://www.heise.de/news/EU-Blaupause-Europa-soll-36-Gigawatt-Rechenkapazitaet-bis-2030-aufbauen-11543491.html",
+              "date": "30.11.2026"
+            }
+          ]
         },
         {
           "id": "big-picture-03",
@@ -215,7 +292,13 @@
           "headline": "AWS plans to sell Trainium systems to outside customers from end of 2027",
           "lede": "A plan, not a product, with no relevance for Germany before 2028.",
           "detail": "Andrew Jassy first disclosed it in late October; Peter DeSantis added details to Bloomberg. Trainium3 is estimated at 20,000 to 25,000 dollars, about half a Blackwell accelerator. Software is the weak point, and Amazon reportedly plans to buy Decart AI for 7.5 billion dollars to help.\nWhy it matters: Anthropic runs on AWS chips among others, so chip competition affects its compute costs long term.\nAction: Ignore.\nTake: Real competition for Nvidia only if the software is fixed, and that is years away.",
-          "sources": []
+          "sources": [
+            {
+              "name": "heise",
+              "url": "https://www.heise.de/news/Amazon-will-Nvidias-KI-Beschleunigern-Konkurrenz-machen-11543261.html",
+              "date": "30.11.2026"
+            }
+          ]
         }
       ]
     }

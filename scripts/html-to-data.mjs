@@ -59,7 +59,7 @@ function parseSources(block) {
   const re = /<a class="src" href="([^"]+)"[^>]*>(.*?)<span class="src-date">(.*?)<\/span><\/a>/gs;
   let m;
   while ((m = re.exec(block)) !== null) {
-    out.push({ name: decode(m[2]), url: m[1], date: decode(m[3]) });
+    out.push({ name: decode(m[2]), url: decode(m[1]), date: decode(m[3]) });
   }
   return out;
 }
@@ -72,7 +72,7 @@ function parseItems(labBlock) {
     const cls = m[1];
     const body = m[3];
     const numRaw = pick(body, /<div class="inum">(\d+)<\/div>/);
-    const sourcesBlock = pick(body, /<div class="sources">(.*?)<\/div>/s);
+    const sourcesBlock = (body.match(/<div class="sources">(.*?)<\/div>/s) || [])[1]; // raw: decode() strips tags
     out.push({
       id: m[2] ?? null,
       num: numRaw ? parseInt(numRaw, 10) : null,
