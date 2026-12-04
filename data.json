@@ -1,97 +1,91 @@
 {
   "schemaVersion": 1,
-  "issueDate": "2026-12-01",
+  "issueDate": "2026-12-04",
   "kw": 49,
   "year": 2026,
-  "period": "Fri 27 – Mon 30 November 2026",
-  "generated": "2026-12-01T06:34:00",
+  "period": "Tue 1 – Thu 3 December 2026",
+  "generated": "2026-12-04T06:45:00",
   "summary": [
     {
-      "text": "Anthropic delays its next pretraining by six weeks and pauses some top-model releases, so do not wait for a new Claude model.",
+      "text": "Test Gemini 4 Live in German: faster voice and 70+ language translation, but no reason to buy Ultra.",
       "href": "#my-stack-01"
     },
     {
-      "text": "German consumer advocates warn Anthropic over its price-change clauses; no action for your Claude Max plan.",
-      "href": "#my-stack-02"
+      "text": "Check your local model downloads: five malicious GGUF files were found on Hugging Face.",
+      "href": "#act-01"
     },
     {
-      "text": "An EU AI labelling duty starts 2 December and may cover clients' own Company-GPTs; read the rule before advising anyone.",
+      "text": "Claude on-premises via AWS is announced with no date or price, so only note it for clients.",
       "href": "#work-02"
     }
   ],
   "rollouts": [
     {
-      "text": "AI labelling duty (EU) · 2 Dec 2026 · The Decoder",
-      "href": "https://the-decoder.de/ki-pro/ki-kennzeichnung-ab-2-dezember-wann-euer-company-gpt-euch-zum-anbieter-macht/"
+      "text": "ChatGPT Enterprise: Dots free trial ends, billing starts · 14 Jan 2027 · OpenAI",
+      "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     {
-      "text": "Claude projects beta, default-on for Team orgs · 9 Dec 2026 · Claude release notes",
-      "href": "https://support.claude.com/en/articles/12138966-release-notes"
-    },
-    {
-      "text": "Google: Search/Maps/Shopping AI-training opt-out without losing history · worldwide \"over the coming months\", no German date · heise",
-      "href": "https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html"
-    },
-    {
-      "text": "Ubuntu local AI launcher, first installable version · January 2027 · heise",
-      "href": "https://www.heise.de/news/Ubuntu-baut-lokalen-KI-Launcher-11543189.html"
+      "text": "Gemini 4 Live in Google Search · worldwide in the coming weeks, no German date · Google",
+      "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     }
   ],
-  "prevHref": "archiv/2026-11-27-fri.html",
-  "categoryCount": 6,
-  "itemCount": 13,
+  "prevHref": "archiv/2026-12-01-tue.html",
+  "categoryCount": 5,
+  "itemCount": 8,
   "labs": [
     {
       "id": "my-stack",
       "name": "Claude & Gemini in Germany",
       "color": "#b5512f",
-      "count": 3,
+      "count": 1,
       "items": [
         {
           "id": "my-stack-01",
           "num": 1,
           "featured": false,
-          "tag": "Policy",
-          "headline": "Anthropic delays next pretraining by six weeks and pauses some top-model releases",
-          "lede": "Per Dario Amodei's essay, new top models may reach users later; no product or date is named and nothing is Germany-specific.",
-          "detail": "Pretraining of the next generation moves from November to January and may slip further. Anthropic also restricted full internal deployment of a new top model and set a 14-day rule: a fresh frontier model is not used to improve future models for 14 days. Amodei asks for laws including a 60 to 90 day waiting period and government power to block risky releases.\nWhy it matters: Your Claude Max and Sopra access run on current models; the release cadence you plan around may slow.\nAction: Nothing to change. Do not plan work around a new Claude model arriving soon.\nTake: Part safety decision, part lobbying for rules that bind all labs, just after the IPO closed (20 Nov). The source names no concrete delay for any product, so treat \"later\" as unknown.\nYour plans: Claude Max and Sopra Claude access: no change today.",
-          "sources": [
-            {
-              "name": "The Decoder",
-              "url": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/",
-              "date": "30.11.2026"
-            }
-          ]
-        },
-        {
-          "id": "my-stack-02",
-          "num": 2,
-          "featured": false,
-          "tag": "Pricing",
-          "headline": "Verbraucherzentrale Niedersachsen warns Anthropic and OpenAI over price-change clauses",
-          "lede": "The consumer group says Anthropic may change prices at its own discretion and some plans are advertised without tax; neither company had commented (heise, 30 Nov).",
-          "detail": "The warning also criticises that neither imprint names an authorised representative. Verbraucherzentrale Brandenburg is already suing OpenAI over pricing. OpenAI plans to merge Chat and Work in ChatGPT Plus and move to token billing, with unclear effects on quotas.\nWhy it matters: You pay for Claude Max from Germany; a successful challenge could limit one-sided price and limit changes in your contract.\nAction: Nothing to do. Keep your invoices; do not switch plans over this.\nTake: A warning letter is not a ruling and these cases take months. Useful signal for client contract reviews, not for your own subscription today.\nYour plans: Claude Max.",
-          "sources": [
-            {
-              "name": "heise KI-Update",
-              "url": "https://www.heise.de/news/KI-Update-kompakt-Verbraucherschutz-Humanity-s-First-Exam-Siri-AI-Gaming-11539087.html",
-              "date": "30.11.2026"
-            }
-          ]
-        },
-        {
-          "id": "my-stack-03",
-          "num": 3,
-          "featured": false,
-          "tag": "Privacy",
-          "headline": "Google lets you keep Search history on and still opt out of AI training",
-          "lede": "Rollout is worldwide \"over the coming months\"; heise does not confirm a date or any difference for Germany.",
-          "detail": "Until now the only way to keep Search, Maps and Shopping activity out of generative-AI training was to turn history off entirely. Google gave no reason for the change and announced it in a short blog post on 30 Nov. In mid-November the Gemini app already got a training opt-out and longer chat retention.\nWhy it matters: Your Google AI Pro plan is family-shared, so the setting applies per family member account.\nAction: When the toggle appears, switch training use off and keep history on. Check the Gemini app setting now.\nTake: A retreat under legal pressure. Verify the toggle works, do not assume.\nYour plans: Free, part of the Google account (Google AI Pro).",
+          "tag": "Model",
+          "headline": "Gemini 4 Live and Live Translate: voice reply in 0.39 s, translation in 70+ languages",
+          "lede": "Live in the Gemini app and Google Search now; Google does not confirm Germany for every feature.",
+          "detail": "Google says Gemini 4 Live answers about three times faster than Gemini 3.8 Live. Gemini 4 Live Translate covers over 70 languages and starts about twice as fast as its predecessor; it is in the Google Übersetzer app for Android and iOS. Artificial Analysis confirms the latency but ranks Live behind Grok Voice 3.0 on speech quality. Meet translation is for eligible Google AI subscribers, Workspace later.\nWhy it matters: You hold Google AI Pro and may upgrade to Ultra; this is a free-to-try Live upgrade, not an Ultra reason.\nAction: Open Gemini Live in German and test it; try the Übersetzer app with your own headphones.\nTake: Faster voice is nice, but it is not a reason to pay for Ultra. German support is not explicitly confirmed, so test before you rely on it.\nYour plans: Gemini app Live: included, tier limits not stated. Meet translation: eligible Google AI subscribers (which tiers is not stated).",
           "sources": [
             {
               "name": "heise",
-              "url": "https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html",
-              "date": "30.11.2026"
+              "url": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html",
+              "date": "03.12.2026"
+            },
+            {
+              "name": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+              "date": "02.12.2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act",
+      "name": "Act on this",
+      "color": "#0f9d63",
+      "count": 1,
+      "items": [
+        {
+          "id": "act-01",
+          "num": 1,
+          "featured": false,
+          "tag": "Security",
+          "headline": "Five malicious GGUF models found on Hugging Face; check your Ollama pulls",
+          "lede": "Applies in Germany like everywhere: Malspark found five malicious GGUF models among about 3.27 million scanned, downloaded 2,428 times.",
+          "detail": "The biggest campaign hides a Windows trojan that a manipulated chat template triggers via PowerShell. A second one targets agents that can run shell commands. The report describes no flaw in LM Studio, Ollama or llama.cpp themselves.\nWhy it matters: You run local LLMs and agents with shell access on your own GPUs.\nAction: Pull only from known publishers, check recent downloads against Malspark's list, and keep agents with shell rights away from unvetted models.\nTake: Real but narrow: it needs you to run a poisoned model on a machine with shell access. Cheap to check, so do it.\nYour plans: Local only.",
+          "sources": [
+            {
+              "name": "Malspark",
+              "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+              "date": "03.12.2026"
+            },
+            {
+              "name": "Digitale Profis",
+              "url": "https://digitaleprofis.de/die-ki-news-der-woche-vom-03-12-2026/",
+              "date": "03.12.2026"
             }
           ]
         }
@@ -101,85 +95,42 @@
       "id": "models",
       "name": "Other models: usable in Germany?",
       "color": "#2f6ddb",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "id": "models-01",
           "num": 1,
           "featured": false,
-          "tag": "Tooling",
-          "headline": "xAI's SpaceXSI merges Cursor into Grok Build; terminal agent takes Anthropic and Google models",
-          "lede": "Desktop app is on grok.com; the source gives no prices and no information for Germany or the EU.",
-          "detail": "Cursor becomes the Grok Build desktop app and the old Grok Build TUI becomes its terminal counterpart. Cursor users in Slack or GitHub are to move to Build from 7 December. New: multiplayer projects, hosted apps, computer use on local machines or cloud VMs. No open-weight model is involved.\nWhy it matters: A direct competitor to Claude Code that can run Claude models, so it matters for client tool comparisons.\nAction: Ignore for now. If you test it, check where data is processed before pointing it at work repositories.\nTake: This competes with Claude Code on the harness, not the model. Without pricing there is nothing to judge.\nYour plans: Not included in Claude Max, Google AI Pro, Microsoft 365 or Sopra access; price not published.",
-          "sources": [
-            {
-              "name": "The Decoder",
-              "url": "https://the-decoder.de/spacexsi-vereint-cursor-und-bisherige-ki-coding-tools-unter-der-neuen-marke-grok-build/",
-              "date": "30.11.2026"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "media",
-      "name": "Image, video & audio",
-      "color": "#c2417a",
-      "count": 1,
-      "items": [
-        {
-          "id": "media-01",
-          "num": 1,
-          "featured": false,
-          "tag": "Voice",
-          "headline": "Google's Gemma Translator: offline speech translation on a Raspberry Pi 5 (8 GB)",
-          "lede": "Runs fully local, no cloud; a Google Creative Lab demo, not a product, so there is no German availability question.",
-          "detail": "Pipeline: Moonshine speech-to-text, Gemma 4 E2B for translation, Moonshine-Voice for speech output, on Google's LiteRT-LM runtime. Reported figures: about 1.5 GB peak RAM, roughly 99 tokens/s prefill and 9 tokens/s decode; Google claims about 300 words per minute.\nWhy it matters: A template for a small voice pipeline in your homelab, and a data point on what E2B-class models can do on tiny hardware.\nAction: If you have a spare Pi 5, look at the project repository linked from the heise article. Otherwise skip.\nTake: Neat demo. The source does not state the licence and does not mention Ollama, so do not build on it yet.\nYour plans: Local only.",
+          "tag": "Model",
+          "headline": "Amazon Ergo: 1.1T open-weight coding model, but not for your GPUs",
+          "lede": "Available in Germany via Bedrock Frankfurt, but only with the global profile, so processing is not limited to the EU.",
+          "detail": "Mixture-of-Experts with 1.1 trillion parameters, 55 billion active, 1 million token context. Weights are on Hugging Face under the Amazon Ergo Open-Weights License (free commercial use; offering it as a service needs a separate deal above $20M revenue). Bedrock prices are $1.00 input and $3.00 output per million tokens. Amazon's own numbers: 65.4% on its AI SWE benchmark vs 85.3% for Claude Opus 5.5; Artificial Analysis index 38 vs 59.\nWhy it matters: Clients who must keep data in the EU cannot use the Bedrock route; a homelab cannot hold 1.1T weights.\nAction: Ignore for now; revisit if a small distilled version appears.\nTake: Cheap and open, but clearly behind Opus 5.5 and behind Kimi K3.1 Pro. The hardware need is not stated by the source.\nYour plans: Needs API (paid) via Bedrock; local only on server-class hardware (vLLM or SGLang).",
           "sources": [
             {
               "name": "heise",
-              "url": "https://www.heise.de/ratgeber/Offline-KI-Uebersetzer-11537922.html",
-              "date": "30.11.2026"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "community",
-      "name": "Community & GitHub",
-      "color": "#8a4fd0",
-      "count": 2,
-      "items": [
-        {
-          "id": "community-01",
-          "num": 1,
-          "featured": false,
-          "tag": "Repo",
-          "headline": "GitHub weekly trending: Stitch skills, last30days skill, Claude trading skills, n8n nod",
-          "lede": "All are open source and the skills work with Claude Code; star figures come from the GitHub weekly trending page of 1 Dec.",
-          "detail": "google-labs-code/stitch-skills: 14,953 stars (+2,555 this week), skills for the Stitch MCP server, usable with Claude Code, Gemini CLI and Cursor. mvanhorn/last30days-skill: 78,372 (+4,887), researches a topic across Reddit, X, YouTube, HN, Polymarket and the web. tradermonty/claude-trading-skills: 9,258 (+1,300), Claude Code skills for equity analysis. n8n-io/nod: 5,730 (+2,264), a personal agent that runs on your machine with a model you choose.\nWhy it matters: Skills now work across tools, and nod is a candidate for your Ollama setup.\nAction: Read the skill files before installing any of them. Test nod against a local Ollama model only if its docs list Ollama; the trending page does not say.\nTake: Stars measure attention, not quality. The trading skills are a hobby toy, not a basis for decisions.\nYour plans: Skills run inside Claude Code under Claude Max; nod is free and local, model cost depends on your choice.",
-          "sources": [
-            {
-              "name": "GitHub Trending",
-              "url": "https://github.com/trending?since=weekly",
-              "date": "01.12.2026"
+              "url": "https://heise.de/news/Amazon-Ergo-AWS-veroeffentlicht-KI-Modell-mit-offenen-Gewichten-fuer-Agenten-11546849.html",
+              "date": "02.12.2026"
             }
           ]
         },
         {
-          "id": "community-02",
+          "id": "models-02",
           "num": 2,
           "featured": false,
-          "tag": "Local AI",
-          "headline": "Ubuntu builds a local-first AI launcher; first installable version planned for January 2027",
-          "lede": "Not available yet; the Ubuntu release is not named and no model or hardware requirement is given.",
-          "detail": "Search and app launching work without AI. AI features must be switched on explicitly, run on local models by default and sit in a sandbox. Large models are not part of the default install. Control is by keyboard and voice. Canonical announced it in the Ubuntu forum.\nWhy it matters: Relevant if your homelab or laptop runs Ubuntu and you want local assistants without a cloud.\nAction: Wait. Watch the Ubuntu forum for the January test version.\nTake: Right direction, but until models and hardware are named it is an announcement only.\nYour plans: Free, local only.",
+          "tag": "Availability",
+          "headline": "ChatGPT Dots launch in Germany; Enterprise free until 13 January",
+          "lede": "Available in Germany now for ChatGPT Plus, Pro and Business; the shopping Wallet stays US-only.",
+          "detail": "Dots are persistent background agents that watch connected mail, calendar and Drive, and ask before important steps. Usage is temporarily extended at launch, and tasks started by a dot count against your plan's Codex or Work allowance. Enterprise has them on by default, free until 13 January 2027, billing from 14 January.\nWhy it matters: Enterprise clients on ChatGPT get this switched on by default, which raises data-access questions for works councils and GDPR.\nAction: If a client uses ChatGPT Enterprise, ask who decided to leave Dots on before the billing date.\nTake: The pitch is a personal agent, but you already get that with Claude Code and routines, with more control. Not worth a ChatGPT subscription for you.\nYour plans: Claude Max, Google AI Pro, Microsoft 365 Family, Sopra access: not included. Needs ChatGPT Plus or higher.",
           "sources": [
             {
-              "name": "heise",
-              "url": "https://www.heise.de/news/Ubuntu-baut-lokalen-KI-Launcher-11543189.html",
-              "date": "30.11.2026"
+              "name": "OpenAI",
+              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+              "date": "02.12.2026"
+            },
+            {
+              "name": "Digitale Profis",
+              "url": "https://digitaleprofis.de/die-ki-news-der-woche-vom-03-12-2026/",
+              "date": "03.12.2026"
             }
           ]
         }
@@ -195,15 +146,15 @@
           "id": "work-01",
           "num": 1,
           "featured": false,
-          "tag": "Rollout",
-          "headline": "Claude projects beta for Team and Enterprise; on by default for Team orgs on 9 December",
-          "lede": "Owners can switch it on in Organization settings; Team organisations get it on 9 Dec unless an owner selects \"Keep disabled\". The note names no regional limit.",
-          "detail": "The new version of projects lets users give Claude a series of related work within one conversation. It is a beta.\nWhy it matters: Sopra is introducing Claude Enterprise, so you will probably see it there, and Team clients get it switched on automatically.\nAction: For a Team client: decide before 9 Dec whether to keep it disabled. Ask Sopra's rollout owner whether it is on.\nTake: Default-on for a beta is the catch. Data handling and works-council questions should be settled first.\nYour plans: Team and Enterprise only (Sopra, if on Enterprise); not Claude Max.",
+          "tag": "Regulation",
+          "headline": "AI Act ban on nudification apps applies since 2 December",
+          "lede": "In force EU-wide, so also in Germany, from 2 December 2026.",
+          "detail": "AI systems that generate non-consensual intimate images or child sexual abuse material cannot be placed on the market, put into service or used in the EU. Fines reach €35 million or 7% of global turnover. The Commission has sent information requests to Google Play, the App Store, Google Search and Meta. Draft guidelines are open for feedback until 8 January 2027.\nWhy it matters: Clients with image-generation tools or Company-GPTs need to know their tools are covered by the prohibition, and that removing content afterwards is not enough in the Commission's view.\nAction: Add the prohibition to client AI policies and check that generative image tools have safeguards.\nTake: Affects few corporate clients directly, but it is the first prohibition applied in this area and a useful checklist item. The page does not say how general-purpose image tools are treated.",
           "sources": [
             {
-              "name": "Claude release notes",
-              "url": "https://support.claude.com/en/articles/12138966-release-notes",
-              "date": "30.11.2026"
+              "name": "European Commission",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+              "date": "02.12.2026"
             }
           ]
         },
@@ -211,15 +162,15 @@
           "id": "work-02",
           "num": 2,
           "featured": false,
-          "tag": "Regulation",
-          "headline": "AI labelling duty starts 2 December: a client's own Company-GPT may make it a provider",
-          "lede": "EU rule, so it applies in Germany. The teaser says companies with their own GPT or a logo-branded website chatbot may be hit; the duties are behind a paywall.",
-          "detail": "I could not read which provision this is, what the duties are or the penalties. The free text only says the duty so far sounded like it was for OpenAI, Anthropic and Google.\nWhy it matters: Clients rolling out internal copilots may suddenly count as providers.\nAction: Read the full article and the legal text before telling any client. Ask which provision applies.\nTake: Do not repeat this to a client yet. The free part does not say enough.",
+          "tag": "Availability",
+          "headline": "Claude on-premises via AWS AI Factories and Managed Agents on Bedrock",
+          "lede": "Announced at re:Invent; no date, price or region stated, so no German date yet.",
+          "detail": "Enterprises can run Claude in their own data centres through AWS AI Factories on Trainium chips, Nvidia GPUs or both. A new Nitro v7 is meant to keep prompts and outputs away from AWS and Anthropic. AWS also announced Claude Managed Agents for Bedrock.\nWhy it matters: This is an argument for German clients with strict data-sovereignty needs, and for the Claude Enterprise discussion at Sopra.\nAction: Wait. Note it for client conversations and ask AWS for an EU date.\nTake: Interesting for regulated industries such as utilities, but a pilot announcement without date or price is not a plan.\nYour plans: Needs API or enterprise contract; not included in Claude Max.",
           "sources": [
             {
-              "name": "The Decoder",
-              "url": "https://the-decoder.de/ki-pro/ki-kennzeichnung-ab-2-dezember-wann-euer-company-gpt-euch-zum-anbieter-macht/",
-              "date": "30.11.2026"
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+              "date": "02.12.2026"
             }
           ]
         },
@@ -227,15 +178,15 @@
           "id": "work-03",
           "num": 3,
           "featured": false,
-          "tag": "Regulation",
-          "headline": "Digital Omnibus: about 100 groups ask Parliament to reject GDPR changes for AI",
-          "lede": "Not law yet: the Council has its position and the European Parliament is still deliberating; it would apply in Germany if passed.",
-          "detail": "Critics say companies could use personal data for AI more easily under \"legitimate interest\", reuse data for other purposes, and that protection for sensitive and pseudonymised data and access rights would weaken. Signatories include EDRi, noyb, BEUC, vzbv and AlgorithmWatch. The open letter is dated 19 Nov 2026.\nWhy it matters: GDPR positions matter for client AI projects, including utilities and works-council talks.\nAction: Do not change client advice. Track the Parliament vote.\nTake: An advocacy letter: this is the critics' reading, not the final text.",
+          "tag": "Jobs",
+          "headline": "SAP reportedly plans to cut at least 10,000 of about 110,700 jobs, citing AI",
+          "lede": "Reported, not confirmed: SAP has not denied it and speaks of continuous reviews.",
+          "detail": "Programming, product support and sales are most affected according to the reports. An official announcement could come with annual figures in late January. The German job-security agreement expires at year-end.\nWhy it matters: SAP is a major consulting partner in German enterprises; cuts affect project staffing and works-council talks.\nAction: Watch for the January figures and ask SAP contacts about project continuity.\nTake: Treat as a signal, not a fact, until SAP confirms.",
           "sources": [
             {
-              "name": "heise",
-              "url": "https://www.heise.de/news/Digitaler-Omnibus-Buendnis-warnt-vor-massiven-Einschnitten-in-Privatsphaere-11541286.html",
-              "date": "30.11.2026"
+              "name": "Digitale Profis",
+              "url": "https://digitaleprofis.de/die-ki-news-der-woche-vom-03-12-2026/",
+              "date": "03.12.2026"
             }
           ]
         }
@@ -245,58 +196,21 @@
       "id": "big-picture",
       "name": "Big picture",
       "color": "#5b5751",
-      "count": 3,
+      "count": 1,
       "items": [
         {
           "id": "big-picture-01",
           "num": 1,
           "featured": false,
-          "tag": "Security",
-          "headline": "Rumoured AI crypto result: Claude finding on lattice schemes (ML-KEM) reportedly due this week",
-          "lede": "Unconfirmed: it rests on a paper title and one researcher's claim. Nothing is published, and today's traffic is reportedly not affected.",
-          "detail": "Nadim Kobeissi says Claude found it by prompting; Jack Cable says the title names ML-KEM, Falcon and ML-DSA and that an attacker with a quantum computer is meant. Separately, Nature reported unconfirmed RSA-factoring rumours. A 21-expert Cryptography Incident Review Group announced a statement, and Scott Aaronson says labs will publish a theoretical advance with no immediate danger.\nWhy it matters: Post-quantum migration plans for clients, especially critical infrastructure, depend on ML-KEM.\nAction: Wait for the CIRG statement and the paper. Do not change any PQC roadmap yet.\nTake: Hold. Credible names, zero evidence so far.",
+          "tag": "Funding",
+          "headline": "OpenAI reportedly raising about $20B at a lower $1.25T valuation",
+          "lede": "Reported by heise via secondary sources; the target was cut from $1.4T.",
+          "detail": "The report says OpenAI is struggling to raise fresh capital. No official statement is cited.\nWhy it matters: Provider stability matters if clients standardise on ChatGPT Enterprise.\nAction: Ignore for now.\nTake: A lower valuation is not a crisis, and the report is unconfirmed.",
           "sources": [
             {
-              "name": "heise",
-              "url": "https://www.heise.de/news/KI-und-Kryptografie-Geruechte-um-geknackte-Verschluesselung-11542342.html",
-              "date": "30.11.2026"
-            },
-            {
-              "name": "The Decoder",
-              "url": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/",
-              "date": "30.11.2026"
-            }
-          ]
-        },
-        {
-          "id": "big-picture-02",
-          "num": 2,
-          "featured": false,
-          "tag": "Policy",
-          "headline": "EU industrial AI blueprint: 36 GW of compute by 2030 and a frontier model by end of 2028",
-          "lede": "A recommendation to the Commission by envoy Jim Hagemann Snabe's team, not a decision and not funded.",
-          "detail": "The roughly 300-page paper targets a 15% share of global AI compute by 2030, up from under 5%, meaning 1 to 2 GW today to about 36 GW. It wants a European model at most six months behind the leaders, estimated at 13 to 23 billion euros. heise is sceptical about the targets and says the funding proposals are vague.\nWhy it matters: Sovereignty arguments will show up in your German client conversations.\nAction: Use it as a signal only.\nTake: Targets without money. Compare with the last missed EU goals.",
-          "sources": [
-            {
-              "name": "heise",
-              "url": "https://www.heise.de/news/EU-Blaupause-Europa-soll-36-Gigawatt-Rechenkapazitaet-bis-2030-aufbauen-11543491.html",
-              "date": "30.11.2026"
-            }
-          ]
-        },
-        {
-          "id": "big-picture-03",
-          "num": 3,
-          "featured": false,
-          "tag": "Strategy",
-          "headline": "AWS plans to sell Trainium systems to outside customers from end of 2027",
-          "lede": "A plan, not a product, with no relevance for Germany before 2028.",
-          "detail": "Andrew Jassy first disclosed it in late October; Peter DeSantis added details to Bloomberg. Trainium3 is estimated at 20,000 to 25,000 dollars, about half a Blackwell accelerator. Software is the weak point, and Amazon reportedly plans to buy Decart AI for 7.5 billion dollars to help.\nWhy it matters: Anthropic runs on AWS chips among others, so chip competition affects its compute costs long term.\nAction: Ignore.\nTake: Real competition for Nvidia only if the software is fixed, and that is years away.",
-          "sources": [
-            {
-              "name": "heise",
-              "url": "https://www.heise.de/news/Amazon-will-Nvidias-KI-Beschleunigern-Konkurrenz-machen-11543261.html",
-              "date": "30.11.2026"
+              "name": "Digitale Profis",
+              "url": "https://digitaleprofis.de/die-ki-news-der-woche-vom-03-12-2026/",
+              "date": "03.12.2026"
             }
           ]
         }
