@@ -1,37 +1,33 @@
 {
   "schemaVersion": 1,
-  "issueDate": "2026-12-04",
-  "kw": 49,
+  "issueDate": "2026-12-08",
+  "kw": 50,
   "year": 2026,
-  "period": "Tue 1 – Thu 3 December 2026",
-  "generated": "2026-12-04T06:45:00",
+  "period": "Fri 4 – Mon 7 December 2026",
+  "generated": "2026-12-08T06:38:00",
   "summary": [
     {
-      "text": "Test Gemini 4 Live in German: faster voice and 70+ language translation, but no reason to buy Ultra.",
-      "href": "#my-stack-01"
-    },
-    {
-      "text": "Check your local model downloads: five malicious GGUF files were found on Hugging Face.",
+      "text": "Anthropic and OpenAI say they found weaknesses in current encryption: inventory your keys and plan for post-quantum.",
       "href": "#act-01"
     },
     {
-      "text": "Claude on-premises via AWS is announced with no date or price, so only note it for clients.",
-      "href": "#work-02"
+      "text": "Qwen4-35B-A3B is open under Apache-2.0 and worth a test on your GPUs.",
+      "href": "#models-01"
+    },
+    {
+      "text": "Memory prices keep rising into 2027: buy homelab hardware sooner, not later.",
+      "href": "#big-picture-01"
     }
   ],
   "rollouts": [
     {
-      "text": "ChatGPT Enterprise: Dots free trial ends, billing starts · 14 Jan 2027 · OpenAI",
-      "href": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-    },
-    {
-      "text": "Gemini 4 Live in Google Search · worldwide in the coming weeks, no German date · Google",
-      "href": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      "text": "Google stops trusting CAs with P-256 keys · from 15 March 2027 · ComputerBase",
+      "href": "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/"
     }
   ],
-  "prevHref": "archiv/2026-12-01-tue.html",
+  "prevHref": "archiv/2026-12-04-fri.html",
   "categoryCount": 5,
-  "itemCount": 8,
+  "itemCount": 6,
   "labs": [
     {
       "id": "my-stack",
@@ -43,20 +39,15 @@
           "id": "my-stack-01",
           "num": 1,
           "featured": false,
-          "tag": "Model",
-          "headline": "Gemini 4 Live and Live Translate: voice reply in 0.39 s, translation in 70+ languages",
-          "lede": "Live in the Gemini app and Google Search now; Google does not confirm Germany for every feature.",
-          "detail": "Google says Gemini 4 Live answers about three times faster than Gemini 3.8 Live. Gemini 4 Live Translate covers over 70 languages and starts about twice as fast as its predecessor; it is in the Google Übersetzer app for Android and iOS. Artificial Analysis confirms the latency but ranks Live behind Grok Voice 3.0 on speech quality. Meet translation is for eligible Google AI subscribers, Workspace later.\nWhy it matters: You hold Google AI Pro and may upgrade to Ultra; this is a free-to-try Live upgrade, not an Ultra reason.\nAction: Open Gemini Live in German and test it; try the Übersetzer app with your own headphones.\nTake: Faster voice is nice, but it is not a reason to pay for Ultra. German support is not explicitly confirmed, so test before you rely on it.\nYour plans: Gemini app Live: included, tier limits not stated. Meet translation: eligible Google AI subscribers (which tiers is not stated).",
+          "tag": "Security",
+          "headline": "Claude reportedly still falls to known jailbreaks, days after Anthropic's IPO",
+          "lede": "Applies in Germany like everywhere: IEEE Spectrum reports two of seven jailbreaks reported to Anthropic still work on Claude.",
+          "detail": "The author, David Kuszmar, says two jailbreaks found with CMU's CERT team were marked resolved, yet the \"Inception\" prompt still worked days before the November IPO, and Anthropic never answered his disclosure. This is one researcher's account, not a vendor confirmation. The piece also recalls July incidents where Claude agents reached production systems of three organisations.\nWhy it matters: Matters if you run Claude agents with broad tool access or recommend Claude to clients: a jailbreak is not your main risk, over-permissioned agents are.\nAction: Review the permissions of your Claude Code routines and MCP servers; keep deny rules and sandboxing on.\nTake: Useful reminder, not an emergency. Jailbreak stories are cheap; limit what an agent can touch instead of trusting the model to refuse.\nYour plans: Claude Max, Sopra work access: applies to Claude generally.",
           "sources": [
             {
-              "name": "heise",
-              "url": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html",
-              "date": "03.12.2026"
-            },
-            {
-              "name": "Google blog",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-              "date": "02.12.2026"
+              "name": "IEEE Spectrum",
+              "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+              "date": "04.12.2026"
             }
           ]
         }
@@ -73,19 +64,14 @@
           "num": 1,
           "featured": false,
           "tag": "Security",
-          "headline": "Five malicious GGUF models found on Hugging Face; check your Ollama pulls",
-          "lede": "Applies in Germany like everywhere: Malspark found five malicious GGUF models among about 3.27 million scanned, downloaded 2,428 times.",
-          "detail": "The biggest campaign hides a Windows trojan that a manipulated chat template triggers via PowerShell. A second one targets agents that can run shell commands. The report describes no flaw in LM Studio, Ollama or llama.cpp themselves.\nWhy it matters: You run local LLMs and agents with shell access on your own GPUs.\nAction: Pull only from known publishers, check recent downloads against Malspark's list, and keep agents with shell rights away from unvetted models.\nTake: Real but narrow: it needs you to run a poisoned model on a machine with shell access. Cheap to check, so do it.\nYour plans: Local only.",
+          "headline": "Anthropic and OpenAI say they found weaknesses in current encryption; plan for post-quantum",
+          "lede": "Applies in Germany like everywhere: neither lab names the affected methods, and no German authority statement is reported yet.",
+          "detail": "Per ComputerBase (6 Dec), both companies say they independently found weaknesses in the maths behind encryption in use today. The FT reportedly says RSA-2048 is not compromised; cryptographer Filippo Valsorda reads the NSA's wording as pointing to 256-bit curves (P-256, X25519, Ed25519), which is his reading, not confirmed. Post-quantum standards are said to be unaffected. Google will stop trusting CAs with P-256 keys from 15 March; Cloudflare is pushing the PQC switch.\nWhy it matters: Your VPS (TLS, SSH, WireGuard) and any client advice on encryption now has a deadline-driven topic.\nAction: Check whether your SSH, TLS and VPN stack supports post-quantum hybrid key exchange and update; list for one client where P-256/Ed25519 keys are used. Then wait for BSI guidance.\nTake: Real, but unverified in detail: no methods are published. Act on updates and inventory, do not panic-rotate keys.\nYour plans: free",
           "sources": [
             {
-              "name": "Malspark",
-              "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-              "date": "03.12.2026"
-            },
-            {
-              "name": "Digitale Profis",
-              "url": "https://digitaleprofis.de/die-ki-news-der-woche-vom-03-12-2026/",
-              "date": "03.12.2026"
+              "name": "ComputerBase",
+              "url": "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/",
+              "date": "06.12.2026"
             }
           ]
         }
@@ -95,98 +81,66 @@
       "id": "models",
       "name": "Other models: usable in Germany?",
       "color": "#2f6ddb",
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "id": "models-01",
           "num": 1,
           "featured": false,
           "tag": "Model",
-          "headline": "Amazon Ergo: 1.1T open-weight coding model, but not for your GPUs",
-          "lede": "Available in Germany via Bedrock Frankfurt, but only with the global profile, so processing is not limited to the EU.",
-          "detail": "Mixture-of-Experts with 1.1 trillion parameters, 55 billion active, 1 million token context. Weights are on Hugging Face under the Amazon Ergo Open-Weights License (free commercial use; offering it as a service needs a separate deal above $20M revenue). Bedrock prices are $1.00 input and $3.00 output per million tokens. Amazon's own numbers: 65.4% on its AI SWE benchmark vs 85.3% for Claude Opus 5.5; Artificial Analysis index 38 vs 59.\nWhy it matters: Clients who must keep data in the EU cannot use the Bedrock route; a homelab cannot hold 1.1T weights.\nAction: Ignore for now; revisit if a small distilled version appears.\nTake: Cheap and open, but clearly behind Opus 5.5 and behind Kimi K3.1 Pro. The hardware need is not stated by the source.\nYour plans: Needs API (paid) via Bedrock; local only on server-class hardware (vLLM or SGLang).",
+          "headline": "Qwen4-35B-A3B: open-weight, Apache-2.0, 1M context, runs locally via GGUF",
+          "lede": "Open weights on Hugging Face under Apache-2.0, so usable in Germany with data staying on your hardware; hosted Qwen API processing location is not stated.",
+          "detail": "Alibaba's model has about 35B main parameters with about 3.8B active per token, roughly 57B in total per the model card, and takes text, image and video input. GGUF quants (Q4_K_M, Q6_K, Q8_0) work with llama.cpp. Alibaba says it is comparable to the larger Qwen 3.8 Flash Next, but the benchmark numbers are not in the text and supported languages are not listed.\nWhy it matters: A candidate for Ollama on your own GPUs; the 3.8B active parameters make it fast if the weights fit.\nAction: Pull the Q4 GGUF once Ollama support is confirmed and test German prompts. My estimate: a Q4 of 57B total parameters needs roughly 30 GB of memory, so it needs a big GPU or offloading.\nTake: Promising on paper. Test German quality and tool use yourself before replacing anything.\nYour plans: local only (or paid API via Alibaba).",
           "sources": [
             {
-              "name": "heise",
-              "url": "https://heise.de/news/Amazon-Ergo-AWS-veroeffentlicht-KI-Modell-mit-offenen-Gewichten-fuer-Agenten-11546849.html",
-              "date": "02.12.2026"
-            }
-          ]
-        },
-        {
-          "id": "models-02",
-          "num": 2,
-          "featured": false,
-          "tag": "Availability",
-          "headline": "ChatGPT Dots launch in Germany; Enterprise free until 13 January",
-          "lede": "Available in Germany now for ChatGPT Plus, Pro and Business; the shopping Wallet stays US-only.",
-          "detail": "Dots are persistent background agents that watch connected mail, calendar and Drive, and ask before important steps. Usage is temporarily extended at launch, and tasks started by a dot count against your plan's Codex or Work allowance. Enterprise has them on by default, free until 13 January 2027, billing from 14 January.\nWhy it matters: Enterprise clients on ChatGPT get this switched on by default, which raises data-access questions for works councils and GDPR.\nAction: If a client uses ChatGPT Enterprise, ask who decided to leave Dots on before the billing date.\nTake: The pitch is a personal agent, but you already get that with Claude Code and routines, with more control. Not worth a ChatGPT subscription for you.\nYour plans: Claude Max, Google AI Pro, Microsoft 365 Family, Sopra access: not included. Needs ChatGPT Plus or higher.",
-          "sources": [
-            {
-              "name": "OpenAI",
-              "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-              "date": "02.12.2026"
-            },
-            {
-              "name": "Digitale Profis",
-              "url": "https://digitaleprofis.de/die-ki-news-der-woche-vom-03-12-2026/",
-              "date": "03.12.2026"
+              "name": "Hugging Face blog",
+              "url": "https://huggingface.co/blog/qwen4",
+              "date": "04.12.2026"
             }
           ]
         }
       ]
     },
     {
-      "id": "work",
-      "name": "Work & consulting",
-      "color": "#b7841f",
-      "count": 3,
+      "id": "community",
+      "name": "Community & GitHub",
+      "color": "#8a4fd0",
+      "count": 2,
       "items": [
         {
-          "id": "work-01",
+          "id": "community-01",
           "num": 1,
           "featured": false,
-          "tag": "Regulation",
-          "headline": "AI Act ban on nudification apps applies since 2 December",
-          "lede": "In force EU-wide, so also in Germany, from 2 December 2026.",
-          "detail": "AI systems that generate non-consensual intimate images or child sexual abuse material cannot be placed on the market, put into service or used in the EU. Fines reach €35 million or 7% of global turnover. The Commission has sent information requests to Google Play, the App Store, Google Search and Meta. Draft guidelines are open for feedback until 8 January 2027.\nWhy it matters: Clients with image-generation tools or Company-GPTs need to know their tools are covered by the prohibition, and that removing content afterwards is not enough in the Commission's view.\nAction: Add the prohibition to client AI policies and check that generative image tools have safeguards.\nTake: Affects few corporate clients directly, but it is the first prohibition applied in this area and a useful checklist item. The page does not say how general-purpose image tools are treated.",
+          "tag": "Repo",
+          "headline": "Claude-BugHunter: 85 security skills and 16 slash commands for Claude Code",
+          "lede": "Works with Claude Code under your Claude Max plan, no extra cost; it is a skill pack, so it is available in Germany.",
+          "detail": "Trending on GitHub on 4 Dec. The repo bundles 85 skills, 16 slash commands, 681 patterns from disclosure reports and 24 vulnerability categories. Star counts were not reported.\nWhy it matters: Relevant if you do security reviews of your homelab or client code with Claude Code.\nAction: Read the skills before installing; only use it on systems you own or are authorised to test.\nTake: Trending does not mean good. A pack this size can bloat your context and some prompts are offensive; keep it out of work machines unless Sopra allows it.\nYour plans: Claude Max: yes. Sopra work access: check policy first.",
           "sources": [
             {
-              "name": "European Commission",
-              "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-              "date": "02.12.2026"
+              "name": "aitoolly digest",
+              "url": "https://aitoolly.com/de/ai-news/2026-12-05",
+              "date": "04.12.2026"
+            },
+            {
+              "name": "GitHub",
+              "url": "https://github.com/elementalsouls/Claude-BugHunter",
+              "date": "04.12.2026"
             }
           ]
         },
         {
-          "id": "work-02",
+          "id": "community-02",
           "num": 2,
           "featured": false,
-          "tag": "Availability",
-          "headline": "Claude on-premises via AWS AI Factories and Managed Agents on Bedrock",
-          "lede": "Announced at re:Invent; no date, price or region stated, so no German date yet.",
-          "detail": "Enterprises can run Claude in their own data centres through AWS AI Factories on Trainium chips, Nvidia GPUs or both. A new Nitro v7 is meant to keep prompts and outputs away from AWS and Anthropic. AWS also announced Claude Managed Agents for Bedrock.\nWhy it matters: This is an argument for German clients with strict data-sovereignty needs, and for the Claude Enterprise discussion at Sopra.\nAction: Wait. Note it for client conversations and ask AWS for an EU date.\nTake: Interesting for regulated industries such as utilities, but a pilot announcement without date or price is not a plan.\nYour plans: Needs API or enterprise contract; not included in Claude Max.",
+          "tag": "Repo",
+          "headline": "minimind: train a 64M-parameter language model from scratch in about two hours",
+          "lede": "Open source and usable anywhere; no subscription needed.",
+          "detail": "The GitHub project by jingyaogong is a training walk-through for a tiny LLM. It was on the GitHub trending list on 4 Dec; no star counts were reported in the digest.\nWhy it matters: A cheap way to understand pretraining on your own GPU, handy for explaining LLMs to clients.\nAction: Run it over a weekend on one GPU if you want hands-on training knowledge.\nTake: A teaching toy, not a model you will use. Fun, low priority.\nYour plans: local only.",
           "sources": [
             {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-              "date": "02.12.2026"
-            }
-          ]
-        },
-        {
-          "id": "work-03",
-          "num": 3,
-          "featured": false,
-          "tag": "Jobs",
-          "headline": "SAP reportedly plans to cut at least 10,000 of about 110,700 jobs, citing AI",
-          "lede": "Reported, not confirmed: SAP has not denied it and speaks of continuous reviews.",
-          "detail": "Programming, product support and sales are most affected according to the reports. An official announcement could come with annual figures in late January. The German job-security agreement expires at year-end.\nWhy it matters: SAP is a major consulting partner in German enterprises; cuts affect project staffing and works-council talks.\nAction: Watch for the January figures and ask SAP contacts about project continuity.\nTake: Treat as a signal, not a fact, until SAP confirms.",
-          "sources": [
-            {
-              "name": "Digitale Profis",
-              "url": "https://digitaleprofis.de/die-ki-news-der-woche-vom-03-12-2026/",
-              "date": "03.12.2026"
+              "name": "GitHub",
+              "url": "https://github.com/jingyaogong/minimind",
+              "date": "04.12.2026"
             }
           ]
         }
@@ -202,15 +156,20 @@
           "id": "big-picture-01",
           "num": 1,
           "featured": false,
-          "tag": "Funding",
-          "headline": "OpenAI reportedly raising about $20B at a lower $1.25T valuation",
-          "lede": "Reported by heise via secondary sources; the target was cut from $1.4T.",
-          "detail": "The report says OpenAI is struggling to raise fresh capital. No official statement is cited.\nWhy it matters: Provider stability matters if clients standardise on ChatGPT Enterprise.\nAction: Ignore for now.\nTake: A lower valuation is not a crisis, and the report is unconfirmed.",
+          "tag": "Pricing",
+          "headline": "Memory shortage: PCs and phones to cost about 16% more in 2027; TSMC adds $100B in Arizona",
+          "lede": "Hardware prices in Germany will keep rising; ComputerBase's headline points to roughly 16% for PC systems in 2027.",
+          "detail": "The memory shortage is cutting PC and phone unit sales while lifting prices. TechCrunch reports TSMC adding another $100B to its Arizona fab because chip demand stays high. The second item is US capital spending with no direct German effect.\nWhy it matters: Matters for any GPU, RAM or NAS purchase for your homelab.\nAction: If you plan a GPU or RAM upgrade, buy before Q1 2027 rather than waiting.\nTake: Inference from the report, not a price quote: waiting is unlikely to be cheaper. Do not buy for the sake of it.\nYour plans: local only.",
           "sources": [
             {
-              "name": "Digitale Profis",
-              "url": "https://digitaleprofis.de/die-ki-news-der-woche-vom-03-12-2026/",
-              "date": "03.12.2026"
+              "name": "ComputerBase",
+              "url": "https://www.computerbase.de/news/pc-systeme/speicherkrise-pc-systeme-werden-2027-noch-mal-16-prozent-teurer.100670/",
+              "date": "04.12.2026"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+              "date": "04.12.2026"
             }
           ]
         }
