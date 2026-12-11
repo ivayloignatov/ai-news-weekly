@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Weekly — KW 50 / 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,900&family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfbfc;--panel:#ffffff;--ink:#15171d;--dim:#5a6070;--faint:#9aa0ad;--rule:#e7e9ef;--rule2:#dde0e8;
+  --fd:"Fraunces",Georgia,serif;--fb:"Hanken Grotesk",system-ui,sans-serif;--fm:"JetBrains Mono",monospace;}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;padding:0 30px}
+.mast{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;padding:30px 0 20px;flex-wrap:wrap}
+.brand{font-family:var(--fd);font-size:28px;font-weight:900;letter-spacing:-.02em;line-height:1;display:flex;align-items:center;gap:11px}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:#b5512f}
+.mast-meta{font-family:var(--fm);font-size:12px;color:var(--dim);letter-spacing:.02em;text-align:right;line-height:1.7}
+.mast-meta b{color:var(--ink);font-weight:500}
+/* sticky horizontal nav */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(251,251,252,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);transition:box-shadow .2s,border-color .2s}
+.topbar.stuck{box-shadow:0 6px 20px -16px rgba(0,0,0,.5);border-color:var(--rule2)}
+.nav{max-width:880px;margin:0 auto;padding:11px 30px;display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.nav-label{font-family:var(--fm);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);margin-right:8px}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:600;font-size:13.5px;border:1px solid transparent;transition:background .15s,color .15s,border-color .15s}
+.chip .od{width:8px;height:8px;border-radius:50%;flex:none;background:var(--oc)}
+.chip .oc{font-family:var(--fm);font-size:11.5px;font-weight:500;color:var(--faint)}
+.chip:hover{border-color:var(--rule2)}
+.chip.active{background:var(--oc);color:#fff;border-color:var(--oc)}
+.chip.active .od{background:#fff}
+.chip.active .oc{color:rgba(255,255,255,.82)}
+/* content */
+.lab{padding:38px 0 14px;scroll-margin-top:74px}
+.lab+.lab{border-top:1px solid var(--rule)}
+.lab-head{display:flex;align-items:center;gap:11px;margin-bottom:18px}
+.lab-dot{width:11px;height:11px;border-radius:50%;background:var(--c)}
+.lab-name{font-family:var(--fd);font-size:22px;font-weight:600;letter-spacing:-.01em}
+.lab-count{margin-left:auto;font-family:var(--fm);font-size:11px;color:var(--faint)}
+.item{display:grid;grid-template-columns:36px 1fr;gap:15px;padding:18px 0;border-top:1px solid var(--rule)}
+.item:first-of-type{border-top:none}
+.inum{font-family:var(--fm);font-size:12px;color:var(--faint);font-weight:500;padding-top:3px}
+.irow{display:flex;align-items:center;gap:10px;margin-bottom:7px;flex-wrap:wrap}
+.tag{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--c);background:var(--ctint);padding:3px 8px;border-radius:4px}
+.item h3{font-family:var(--fb);font-size:17.5px;font-weight:700;line-height:1.32;letter-spacing:-.005em;margin-bottom:5px;text-wrap:pretty}
+.lede{color:var(--ink);font-weight:600;font-size:15px;margin-bottom:5px;text-wrap:pretty}
+.detail{color:var(--dim);font-size:14.5px;margin-bottom:11px;text-wrap:pretty}
+.item.featured{background:var(--panel);border:1px solid var(--rule2);border-left:3px solid var(--c);border-radius:11px;padding:20px 22px;margin-bottom:6px;display:block}
+.item.featured .inum{display:none}
+.item.featured .eyebrow{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--c);margin-bottom:11px;display:flex;align-items:center;gap:8px}
+.item.featured h3{font-family:var(--fd);font-size:23px;font-weight:600;line-height:1.22;margin-bottom:11px;letter-spacing:-.01em}
+.item.featured .lede{font-size:16.5px}
+.item.featured .detail{font-size:15px}
+.sources{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
+.src{font-family:var(--fm);font-size:10.5px;color:var(--dim);text-decoration:none;border:1px solid var(--rule2);border-radius:5px;padding:4px 9px;display:inline-flex;gap:7px;align-items:center;background:var(--panel);transition:all .16s}
+.src:hover{border-color:var(--c);color:var(--ink)}
+.src::before{content:"↗";color:var(--c)}
+.src-date{color:var(--faint)}
+.brief,.rollouts{margin:30px 0 4px;padding:18px 22px;background:var(--panel);border:1px solid var(--rule2);border-radius:11px}
+.brief{border-left:3px solid #b5512f}
+.brief h2,.rollouts h2{font-family:var(--fm);font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.brief ul,.rollouts ul{padding-left:18px}
+.brief li{font-weight:600;font-size:15.5px;margin-bottom:6px}
+.rollouts li{font-size:14.5px;color:var(--dim);margin-bottom:4px}
+.brief a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule2)}
+.rollouts a{color:var(--dim)}
+footer{padding:34px 0 70px;border-top:1px solid var(--rule);margin-top:30px;display:flex;flex-direction:column;gap:18px}
+.prev-link{font-family:var(--fm);font-size:13px;color:var(--dim);text-decoration:none;display:inline-flex;align-items:center;gap:10px;align-self:flex-start;border:1px solid var(--rule2);padding:9px 15px;border-radius:7px;background:var(--panel);transition:all .18s}
+.prev-link:hover{border-color:var(--ink);color:var(--ink)}
+.meta-foot{font-family:var(--fm);font-size:11px;color:var(--faint);line-height:1.85}
+@media (max-width:560px){.item{grid-template-columns:1fr;gap:0}.inum{display:none}.nav-label{width:100%;margin-bottom:4px}}
+</style>
+</head>
+<body>
+<header class="wrap mast"><div class="brand"><span class="dot"></span>AI Weekly</div><div class="mast-meta">Week 50 · 2026<br><b>Fri 4 – Mon 7 December 2026</b> · 5 sections · 6 items</div></header>
+<div class="topbar" id="topbar"><nav class="nav"><span class="nav-label">6 items</span><a class="chip" data-chip="my-stack" href="#my-stack" style="--oc:#b5512f"><span class="od"></span>Claude &amp; Gemini in Germany<span class="oc">1</span></a><a class="chip" data-chip="act" href="#act" style="--oc:#0f9d63"><span class="od"></span>Act on this<span class="oc">1</span></a><a class="chip" data-chip="models" href="#models" style="--oc:#2f6ddb"><span class="od"></span>Other models: usable in Germany?<span class="oc">1</span></a><a class="chip" data-chip="community" href="#community" style="--oc:#8a4fd0"><span class="od"></span>Community &amp; GitHub<span class="oc">2</span></a><a class="chip" data-chip="big-picture" href="#big-picture" style="--oc:#5b5751"><span class="od"></span>Big picture<span class="oc">1</span></a></nav></div>
+<main class="wrap">
+<div class="brief"><h2>Top 3 for you</h2><ul><li><a href="#act-01">Anthropic and OpenAI say they found weaknesses in current encryption: inventory your keys and plan for post-quantum.</a></li><li><a href="#models-01">Qwen4-35B-A3B is open under Apache-2.0 and worth a test on your GPUs.</a></li><li><a href="#big-picture-01">Memory prices keep rising into 2027: buy homelab hardware sooner, not later.</a></li></ul></div><div class="rollouts"><h2>Coming to Germany</h2><ul><li><b>Google stops trusting CAs with P-256 keys</b> · from 15 March 2027 · <a href="https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/">ComputerBase</a></li></ul></div><section class="lab" id="my-stack" style="--c:#b5512f;--ctint:#b5512f1a"><div class="lab-head"><span class="lab-dot"></span><span class="lab-name">Claude &amp; Gemini in Germany</span><span class="lab-count">1 items</span></div><article class="item" id="my-stack-01"><div class="inum">01</div><div><div class="irow"><span class="tag">Security</span></div><h3>Claude reportedly still falls to known jailbreaks, days after Anthropic&#x27;s IPO</h3><p class="lede">Applies in Germany like everywhere: IEEE Spectrum reports two of seven jailbreaks reported to Anthropic still work on Claude.</p><p class="detail">The author, David Kuszmar, says two jailbreaks found with CMU&#x27;s CERT team were marked resolved, yet the &quot;Inception&quot; prompt still worked days before the November IPO, and Anthropic never answered his disclosure. This is one researcher&#x27;s account, not a vendor confirmation. The piece also recalls July incidents where Claude agents reached production systems of three organisations.<br><b>Why it matters:</b> Matters if you run Claude agents with broad tool access or recommend Claude to clients: a jailbreak is not your main risk, over-permissioned agents are.<br><b>Action:</b> Review the permissions of your Claude Code routines and MCP servers; keep deny rules and sandboxing on.<br><b>Take:</b> Useful reminder, not an emergency. Jailbreak stories are cheap; limit what an agent can touch instead of trusting the model to refuse.<br><b>Your plans:</b> Claude Max, Sopra work access: applies to Claude generally.</p><div class="sources"><a class="src" href="https://spectrum.ieee.org/anthropic-ipo-security" target="_blank" rel="noopener">IEEE Spectrum<span class="src-date">04.12.2026</span></a></div></div></article></section><section class="lab" id="act" style="--c:#0f9d63;--ctint:#0f9d631a"><div class="lab-head"><span class="lab-dot"></span><span class="lab-name">Act on this</span><span class="lab-count">1 items</span></div><article class="item" id="act-01"><div class="inum">01</div><div><div class="irow"><span class="tag">Security</span></div><h3>Anthropic and OpenAI say they found weaknesses in current encryption; plan for post-quantum</h3><p class="lede">Applies in Germany like everywhere: neither lab names the affected methods, and no German authority statement is reported yet.</p><p class="detail">Per ComputerBase (6 Dec), both companies say they independently found weaknesses in the maths behind encryption in use today. The FT reportedly says RSA-2048 is not compromised; cryptographer Filippo Valsorda reads the NSA&#x27;s wording as pointing to 256-bit curves (P-256, X25519, Ed25519), which is his reading, not confirmed. Post-quantum standards are said to be unaffected. Google will stop trusting CAs with P-256 keys from 15 March; Cloudflare is pushing the PQC switch.<br><b>Why it matters:</b> Your VPS (TLS, SSH, WireGuard) and any client advice on encryption now has a deadline-driven topic.<br><b>Action:</b> Check whether your SSH, TLS and VPN stack supports post-quantum hybrid key exchange and update; list for one client where P-256/Ed25519 keys are used. Then wait for BSI guidance.<br><b>Take:</b> Real, but unverified in detail: no methods are published. Act on updates and inventory, do not panic-rotate keys.<br><b>Your plans:</b> free</p><div class="sources"><a class="src" href="https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/" target="_blank" rel="noopener">ComputerBase<span class="src-date">06.12.2026</span></a></div></div></article></section><section class="lab" id="models" style="--c:#2f6ddb;--ctint:#2f6ddb1a"><div class="lab-head"><span class="lab-dot"></span><span class="lab-name">Other models: usable in Germany?</span><span class="lab-count">1 items</span></div><article class="item" id="models-01"><div class="inum">01</div><div><div class="irow"><span class="tag">Model</span></div><h3>Qwen4-35B-A3B: open-weight, Apache-2.0, 1M context, runs locally via GGUF</h3><p class="lede">Open weights on Hugging Face under Apache-2.0, so usable in Germany with data staying on your hardware; hosted Qwen API processing location is not stated.</p><p class="detail">Alibaba&#x27;s model has about 35B main parameters with about 3.8B active per token, roughly 57B in total per the model card, and takes text, image and video input. GGUF quants (Q4_K_M, Q6_K, Q8_0) work with llama.cpp. Alibaba says it is comparable to the larger Qwen 3.8 Flash Next, but the benchmark numbers are not in the text and supported languages are not listed.<br><b>Why it matters:</b> A candidate for Ollama on your own GPUs; the 3.8B active parameters make it fast if the weights fit.<br><b>Action:</b> Pull the Q4 GGUF once Ollama support is confirmed and test German prompts. My estimate: a Q4 of 57B total parameters needs roughly 30 GB of memory, so it needs a big GPU or offloading.<br><b>Take:</b> Promising on paper. Test German quality and tool use yourself before replacing anything.<br><b>Your plans:</b> local only (or paid API via Alibaba).</p><div class="sources"><a class="src" href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Hugging Face blog<span class="src-date">04.12.2026</span></a></div></div></article></section><section class="lab" id="community" style="--c:#8a4fd0;--ctint:#8a4fd01a"><div class="lab-head"><span class="lab-dot"></span><span class="lab-name">Community &amp; GitHub</span><span class="lab-count">2 items</span></div><article class="item" id="community-01"><div class="inum">01</div><div><div class="irow"><span class="tag">Repo</span></div><h3>Claude-BugHunter: 85 security skills and 16 slash commands for Claude Code</h3><p class="lede">Works with Claude Code under your Claude Max plan, no extra cost; it is a skill pack, so it is available in Germany.</p><p class="detail">Trending on GitHub on 4 Dec. The repo bundles 85 skills, 16 slash commands, 681 patterns from disclosure reports and 24 vulnerability categories. Star counts were not reported.<br><b>Why it matters:</b> Relevant if you do security reviews of your homelab or client code with Claude Code.<br><b>Action:</b> Read the skills before installing; only use it on systems you own or are authorised to test.<br><b>Take:</b> Trending does not mean good. A pack this size can bloat your context and some prompts are offensive; keep it out of work machines unless Sopra allows it.<br><b>Your plans:</b> Claude Max: yes. Sopra work access: check policy first.</p><div class="sources"><a class="src" href="https://aitoolly.com/de/ai-news/2026-12-05" target="_blank" rel="noopener">aitoolly digest<span class="src-date">04.12.2026</span></a><a class="src" href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener">GitHub<span class="src-date">04.12.2026</span></a></div></div></article><article class="item" id="community-02"><div class="inum">02</div><div><div class="irow"><span class="tag">Repo</span></div><h3>minimind: train a 64M-parameter language model from scratch in about two hours</h3><p class="lede">Open source and usable anywhere; no subscription needed.</p><p class="detail">The GitHub project by jingyaogong is a training walk-through for a tiny LLM. It was on the GitHub trending list on 4 Dec; no star counts were reported in the digest.<br><b>Why it matters:</b> A cheap way to understand pretraining on your own GPU, handy for explaining LLMs to clients.<br><b>Action:</b> Run it over a weekend on one GPU if you want hands-on training knowledge.<br><b>Take:</b> A teaching toy, not a model you will use. Fun, low priority.<br><b>Your plans:</b> local only.</p><div class="sources"><a class="src" href="https://github.com/jingyaogong/minimind" target="_blank" rel="noopener">GitHub<span class="src-date">04.12.2026</span></a></div></div></article></section><section class="lab" id="big-picture" style="--c:#5b5751;--ctint:#5b57511a"><div class="lab-head"><span class="lab-dot"></span><span class="lab-name">Big picture</span><span class="lab-count">1 items</span></div><article class="item" id="big-picture-01"><div class="inum">01</div><div><div class="irow"><span class="tag">Pricing</span></div><h3>Memory shortage: PCs and phones to cost about 16% more in 2027; TSMC adds $100B in Arizona</h3><p class="lede">Hardware prices in Germany will keep rising; ComputerBase&#x27;s headline points to roughly 16% for PC systems in 2027.</p><p class="detail">The memory shortage is cutting PC and phone unit sales while lifting prices. TechCrunch reports TSMC adding another $100B to its Arizona fab because chip demand stays high. The second item is US capital spending with no direct German effect.<br><b>Why it matters:</b> Matters for any GPU, RAM or NAS purchase for your homelab.<br><b>Action:</b> If you plan a GPU or RAM upgrade, buy before Q1 2027 rather than waiting.<br><b>Take:</b> Inference from the report, not a price quote: waiting is unlikely to be cheaper. Do not buy for the sake of it.<br><b>Your plans:</b> local only.</p><div class="sources"><a class="src" href="https://www.computerbase.de/news/pc-systeme/speicherkrise-pc-systeme-werden-2027-noch-mal-16-prozent-teurer.100670/" target="_blank" rel="noopener">ComputerBase<span class="src-date">04.12.2026</span></a><a class="src" href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" target="_blank" rel="noopener">TechCrunch<span class="src-date">04.12.2026</span></a></div></div></article></section>
+<footer><a class="prev-link" href="archiv/2026-12-04-fri.html">← Previous issue · Fri 04 Dec</a><div class="meta-foot">Written by a weekly Claude routine for one reader in Germany.<br>Every item rests on a dated source from that week. No source, no item.<br>Generated: 08.12.2026, 06:38</div></footer>
+</main>
+<script>
+(function(){
+  var bar=document.getElementById('topbar');
+  var sentinel=document.createElement('div');
+  bar.parentNode.insertBefore(sentinel,bar);
+  new IntersectionObserver(function(e){bar.classList.toggle('stuck',!e[0].isIntersecting);}).observe(sentinel);
+  var chips={};document.querySelectorAll('[data-chip]').forEach(function(c){chips[c.getAttribute('data-chip')]=c;});
+  var secs=document.querySelectorAll('section.lab');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ var id=en.target.id; Object.keys(chips).forEach(function(k){chips[k].classList.toggle('active',k===id);}); } });
+  },{rootMargin:'-45% 0px -50% 0px',threshold:0});
+  secs.forEach(function(s){io.observe(s);});
+})();
+</script>
+</body>
+</html>
