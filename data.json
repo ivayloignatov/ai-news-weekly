@@ -1,53 +1,106 @@
 {
   "schemaVersion": 1,
-  "issueDate": "2026-12-08",
+  "issueDate": "2026-12-11",
   "kw": 50,
   "year": 2026,
-  "period": "Fri 4 – Mon 7 December 2026",
-  "generated": "2026-12-08T06:38:00",
+  "period": "Tue 8 – Thu 10 December 2026",
+  "generated": "2026-12-11T06:55:00",
   "summary": [
     {
-      "text": "Anthropic and OpenAI say they found weaknesses in current encryption: inventory your keys and plan for post-quantum.",
+      "text": "Hugging Face swapped its SSH host keys on 9 December: verify fingerprints before you accept the host-key warning.",
+      "href": "#act-02"
+    },
+    {
+      "text": "Claude Duet is open in 150+ countries but not in Germany or the EEA, with no date.",
+      "href": "#my-stack-01"
+    },
+    {
+      "text": "Google's Ultra coding-agent pilot excludes family-shared AI Pro: stay on Pro.",
       "href": "#act-01"
-    },
-    {
-      "text": "Qwen4-35B-A3B is open under Apache-2.0 and worth a test on your GPUs.",
-      "href": "#models-01"
-    },
-    {
-      "text": "Memory prices keep rising into 2027: buy homelab hardware sooner, not later.",
-      "href": "#big-picture-01"
     }
   ],
-  "rollouts": [
-    {
-      "text": "Google stops trusting CAs with P-256 keys · from 15 March 2027 · ComputerBase",
-      "href": "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/"
-    }
-  ],
-  "prevHref": "archiv/2026-12-04-fri.html",
+  "rollouts": [],
+  "prevHref": "archiv/2026-12-08-tue.html",
   "categoryCount": 5,
-  "itemCount": 6,
+  "itemCount": 12,
   "labs": [
     {
       "id": "my-stack",
       "name": "Claude & Gemini in Germany",
       "color": "#b5512f",
-      "count": 1,
+      "count": 4,
       "items": [
         {
           "id": "my-stack-01",
           "num": 1,
           "featured": false,
-          "tag": "Security",
-          "headline": "Claude reportedly still falls to known jailbreaks, days after Anthropic's IPO",
-          "lede": "Applies in Germany like everywhere: IEEE Spectrum reports two of seven jailbreaks reported to Anthropic still work on Claude.",
-          "detail": "The author, David Kuszmar, says two jailbreaks found with CMU's CERT team were marked resolved, yet the \"Inception\" prompt still worked days before the November IPO, and Anthropic never answered his disclosure. This is one researcher's account, not a vendor confirmation. The piece also recalls July incidents where Claude agents reached production systems of three organisations.\nWhy it matters: Matters if you run Claude agents with broad tool access or recommend Claude to clients: a jailbreak is not your main risk, over-permissioned agents are.\nAction: Review the permissions of your Claude Code routines and MCP servers; keep deny rules and sandboxing on.\nTake: Useful reminder, not an emergency. Jailbreak stories are cheap; limit what an agent can touch instead of trusting the model to refuse.\nYour plans: Claude Max, Sopra work access: applies to Claude generally.",
+          "tag": "Availability",
+          "headline": "Claude Duet leaves preview in 150+ countries, but not in Germany",
+          "lede": "Not available in Germany or the rest of the EEA yet; Anthropic says the EEA is next but gives no date.",
+          "detail": "Duet is Anthropic's always-on work agent on Claude Opus 5.5: it watches connected mail, calendars and chats, can start tasks itself and has its own cloud browser and computer. It is now open on Pro, Max, Ultra and Team without a waitlist (iOS, Android, Mac, web); Enterprise via private beta on request. OpenAI's Dots and Meta's Muse are already live in the EU.\nWhy it matters: You pay for Max, so Duet would be included, but it shares your Claude and Claude Code usage limits and heavy tasks eat more of that budget.\nAction: Wait. Do not use a VPN or a foreign account to get around the region block: that breaks the terms and puts work data into an agent that is not cleared for the EU.\nTake: Another US-first launch for Germany. Nothing to do until a EEA date appears.\nYour plans: Claude Max: yes, once available in Germany. Sopra work access: not yet (Enterprise beta only on request).",
           "sources": [
             {
-              "name": "IEEE Spectrum",
-              "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-              "date": "04.12.2026"
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+              "date": "10.12.2026"
+            }
+          ]
+        },
+        {
+          "id": "my-stack-02",
+          "num": 2,
+          "featured": false,
+          "tag": "Policy",
+          "headline": "Anthropic bars Claude from helping break real-world cryptography",
+          "lede": "Global usage-policy change dated 8 December, so it applies in Germany as well.",
+          "detail": "Anthropic cites the accelerating mathematical capabilities of advanced models. The policy now also covers devising new ways to defeat encryption or solving the maths that security systems rely on. This follows the joint Anthropic/OpenAI statement last weekend about weaknesses in some of the maths behind encryption, which both say are no immediate threat. No enforcement details are given.\nWhy it matters: If you do security work or client crypto reviews with Claude Code, requests about breaking schemes may now be refused; defensive work (inventory, migration to post-quantum) is not affected as far as the policy text reported goes.\nAction: Check your own prompts for pen-test or crypto-analysis work. Keep a local model as fallback for legitimate research.\nTake: Expected, and mostly signalling. The real story is still the undisclosed findings, not the policy line.\nYour plans: Applies to Claude Max, Claude Enterprise via Sopra and the API alike.",
+          "sources": [
+            {
+              "name": "BNN Bloomberg (AP)",
+              "url": "https://www.bnnbloomberg.ca/markets/crypto/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/",
+              "date": "08.12.2026"
+            },
+            {
+              "name": "Claude release notes",
+              "url": "https://support.anthropic.com/en/articles/12138966-release-notes",
+              "date": "08.12.2026"
+            }
+          ]
+        },
+        {
+          "id": "my-stack-03",
+          "num": 3,
+          "featured": false,
+          "tag": "Feature",
+          "headline": "Claude Tag is generally available in Slack for Team and Enterprise",
+          "lede": "Available on Team and Enterprise; the page does not say anything about Germany or the EU and states that there is no data residency.",
+          "detail": "Teams tag Claude in channels or let it monitor one to triage, investigate and finish work; it can open draft pull requests on GitHub and run Snowflake queries. New: personal connectors, group DMs, Slack Connect controls and, on Enterprise, delegated administration plus a beta Claude Tag API. Not available with zero data retention, customer-managed keys or the HIPAA setup. Anthropic also published its Workload Authorization Grant (WAG), an open standard for short-lived per-agent credentials, in public beta in Tag.\nWhy it matters: If the Sopra Claude Enterprise plan comes with Slack, this is the first real chat-based agent your colleagues would see; clients on Slack may ask about it.\nAction: When Sopra's rollout details arrive, ask whether Tag is enabled and where data is processed. Skip it for personal use.\nTake: Useful for teams already in Slack. The missing data-residency answer is the catch for German clients.\nYour plans: Not in Claude Max. Needs Team or Enterprise (usage-billed). Sopra work access: depends on their tenant settings.",
+          "sources": [
+            {
+              "name": "Claude",
+              "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+              "date": "08.12.2026"
+            },
+            {
+              "name": "Claude (WAG)",
+              "url": "https://claude.com/resources/articles/workload-authorization-grant",
+              "date": "08.12.2026"
+            }
+          ]
+        },
+        {
+          "id": "my-stack-04",
+          "num": 4,
+          "featured": false,
+          "tag": "Feature",
+          "headline": "Async tools are generally available in the Claude API",
+          "lede": "Global API feature from 9 December; Claude can keep working while a slow tool call runs.",
+          "detail": "Your application marks a tool result as arriving later and sends it when ready, so tests or large searches do not block the agent. Generally available in the Messages API, public beta in Claude Managed Agents, for Claude Opus 4.8 and newer. On Amazon Bedrock and Microsoft Foundry only the Messages API supports it.\nWhy it matters: Relevant if you build your own agents or MCP-heavy workflows on the API. The page says nothing about Claude Code itself.\nAction: Try it only if you already have an API agent with slow tools. Otherwise ignore.\nTake: Solid plumbing for agent builders, nothing for daily chat or Claude Code users.\nYour plans: Needs API (paid). Not part of Claude Max.",
+          "sources": [
+            {
+              "name": "Claude",
+              "url": "https://claude.com/resources/articles/async-tools",
+              "date": "09.12.2026"
             }
           ]
         }
@@ -57,21 +110,42 @@
       "id": "act",
       "name": "Act on this",
       "color": "#0f9d63",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "id": "act-01",
           "num": 1,
           "featured": false,
-          "tag": "Security",
-          "headline": "Anthropic and OpenAI say they found weaknesses in current encryption; plan for post-quantum",
-          "lede": "Applies in Germany like everywhere: neither lab names the affected methods, and no German authority statement is reported yet.",
-          "detail": "Per ComputerBase (6 Dec), both companies say they independently found weaknesses in the maths behind encryption in use today. The FT reportedly says RSA-2048 is not compromised; cryptographer Filippo Valsorda reads the NSA's wording as pointing to 256-bit curves (P-256, X25519, Ed25519), which is his reading, not confirmed. Post-quantum standards are said to be unaffected. Google will stop trusting CAs with P-256 keys from 15 March; Cloudflare is pushing the PQC switch.\nWhy it matters: Your VPS (TLS, SSH, WireGuard) and any client advice on encryption now has a deadline-driven topic.\nAction: Check whether your SSH, TLS and VPN stack supports post-quantum hybrid key exchange and update; list for one client where P-256/Ed25519 keys are used. Then wait for BSI guidance.\nTake: Real, but unverified in detail: no methods are published. Act on updates and inventory, do not panic-rotate keys.\nYour plans: free",
+          "tag": "Plan",
+          "headline": "Google AI Ultra pilot for third-party coding agents: not a reason to upgrade",
+          "lede": "A 30-day pilot until 9 January 2027; Germany is not named or excluded, and shared family members and AI Pro are not eligible.",
+          "detail": "Personal AI Ultra subscribers on a personal @gmail.com account (or the paying family manager) get a separate monthly allowance for Gemini 4 Neon, Carbon, Hydrogen and Gemini 3.5 Flash-Lite in seven listed agents: Amp, fx (Vercel), Hermes Agent, omp, OpenClaw, OpenCode and Pi. Requests fall under the unpaid-services terms, so prompts and code may be logged and used for model development. Re-authentication every 7 days; Search grounding, Deep Research and image generation do not work.\nWhy it matters: You are weighing Pro against Ultra. This does not change that decision: your family-shared Pro plan is excluded, and none of your main tools (Claude Code, Gemini CLI) are on the list.\nAction: Stay on AI Pro. Revisit Ultra only if Google makes this permanent and adds Gemini CLI or a tool you use. Never send client code through it.\nTake: A time-limited promo with logging attached. Do not pay for Ultra because of it.\nYour plans: Google AI Pro (family-shared): not eligible. Google AI Ultra: yes, with the limits above. Claude Max, Microsoft 365 Family, Sopra: not relevant.",
           "sources": [
             {
-              "name": "ComputerBase",
-              "url": "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/",
-              "date": "06.12.2026"
+              "name": "Google AI Studio docs",
+              "url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps",
+              "date": "09.12.2026"
+            },
+            {
+              "name": "AI Compass",
+              "url": "https://ashutoshai.com/ai-compass/2026/12/09/google-ai-ultra-third-party-coding-pilot/",
+              "date": "09.12.2026"
+            }
+          ]
+        },
+        {
+          "id": "act-02",
+          "num": 2,
+          "featured": false,
+          "tag": "Security",
+          "headline": "Hugging Face rotated its SSH host keys on 9 December; expect a host-key warning",
+          "lede": "Applies to everyone using Git over SSH with hf.co, Spaces or Jobs, including in Germany; HTTPS and tokens are unaffected.",
+          "detail": "From 09:00 UTC on 9 December the keys for hf.co, ssh.hf.space and ssh.hf.jobs changed and now include a post-quantum host key. SHA-1 RSA signatures and DSA keys are refused; the hybrid key exchange mlkem768x25519 has been live since 3 December. Published new fingerprints are in the blog post.\nWhy it matters: Your homelab scripts, CI jobs or model pulls over SSH will stop with \"REMOTE HOST IDENTIFICATION HAS CHANGED\". After last week's report of malicious GGUF files, do not click through blindly.\nAction: If you use git@hf.co: compare the fingerprint with the blog post, run ssh-keygen -R for the old entry, add the new lines. Add the post-quantum lines only on OpenSSH 10.6 or newer; on 10.2p1 ssh-keygen -R reportedly fails on files that contain them. Switch any DSA key to Ed25519.\nTake: Routine, but the warning is exactly what an attacker would also trigger. Verify against the official post.\nYour plans: Free.",
+          "sources": [
+            {
+              "name": "Hugging Face blog",
+              "url": "https://huggingface.co/blog/ssh-post-quantum",
+              "date": "09.12.2026"
             }
           ]
         }
@@ -81,95 +155,137 @@
       "id": "models",
       "name": "Other models: usable in Germany?",
       "color": "#2f6ddb",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "id": "models-01",
           "num": 1,
           "featured": false,
           "tag": "Model",
-          "headline": "Qwen4-35B-A3B: open-weight, Apache-2.0, 1M context, runs locally via GGUF",
-          "lede": "Open weights on Hugging Face under Apache-2.0, so usable in Germany with data staying on your hardware; hosted Qwen API processing location is not stated.",
-          "detail": "Alibaba's model has about 35B main parameters with about 3.8B active per token, roughly 57B in total per the model card, and takes text, image and video input. GGUF quants (Q4_K_M, Q6_K, Q8_0) work with llama.cpp. Alibaba says it is comparable to the larger Qwen 3.8 Flash Next, but the benchmark numbers are not in the text and supported languages are not listed.\nWhy it matters: A candidate for Ollama on your own GPUs; the 3.8B active parameters make it fast if the weights fit.\nAction: Pull the Q4 GGUF once Ollama support is confirmed and test German prompts. My estimate: a Q4 of 57B total parameters needs roughly 30 GB of memory, so it needs a big GPU or offloading.\nTake: Promising on paper. Test German quality and tool use yourself before replacing anything.\nYour plans: local only (or paid API via Alibaba).",
+          "headline": "UK AISI: open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges",
+          "lede": "Open-weight (weights public since November), so no German availability issue; the model is far too large for home GPUs.",
+          "detail": "AISI says it is the first open-weight model at this level. On the 23-step \"Doing Life\" range Kimi completed it in 3 of 10 runs versus 2 of 10 for Mythos 5; on \"Doing Life Advanced\" it solved 1 of 10; neither solved the hardest range. Kimi refused none of the cyber tasks, and solves cost about $42 via API. AISI puts the open-weight lag at 4 to 7 months, down from 6 to 10 in 2025. Caveats: no active defenders, only 10 to 12 attempts per range.\nWhy it matters: Clients in energy and utilities will ask what attackers can now do with free models. Your own Claude access has cyber safeguards that open weights simply do not have.\nAction: Use the AISI post when a client asks about AI-assisted attacks. Do not use Moonshot's own API for client data: the sources do not say where it is processed.\nTake: A credible, UK-government-backed data point, but small samples on ranges without defenders. Read it as \"the gap is closing\", not \"Kimi is better\".\nYour plans: Local only in theory (very large); otherwise needs API (paid).",
           "sources": [
             {
-              "name": "Hugging Face blog",
-              "url": "https://huggingface.co/blog/qwen4",
-              "date": "04.12.2026"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "community",
-      "name": "Community & GitHub",
-      "color": "#8a4fd0",
-      "count": 2,
-      "items": [
-        {
-          "id": "community-01",
-          "num": 1,
-          "featured": false,
-          "tag": "Repo",
-          "headline": "Claude-BugHunter: 85 security skills and 16 slash commands for Claude Code",
-          "lede": "Works with Claude Code under your Claude Max plan, no extra cost; it is a skill pack, so it is available in Germany.",
-          "detail": "Trending on GitHub on 4 Dec. The repo bundles 85 skills, 16 slash commands, 681 patterns from disclosure reports and 24 vulnerability categories. Star counts were not reported.\nWhy it matters: Relevant if you do security reviews of your homelab or client code with Claude Code.\nAction: Read the skills before installing; only use it on systems you own or are authorised to test.\nTake: Trending does not mean good. A pack this size can bloat your context and some prompts are offensive; keep it out of work machines unless Sopra allows it.\nYour plans: Claude Max: yes. Sopra work access: check policy first.",
-          "sources": [
-            {
-              "name": "aitoolly digest",
-              "url": "https://aitoolly.com/de/ai-news/2026-12-05",
-              "date": "04.12.2026"
-            },
-            {
-              "name": "GitHub",
-              "url": "https://github.com/elementalsouls/Claude-BugHunter",
-              "date": "04.12.2026"
+              "name": "UK AISI",
+              "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+              "date": "08.12.2026"
             }
           ]
         },
         {
-          "id": "community-02",
+          "id": "models-02",
           "num": 2,
           "featured": false,
-          "tag": "Repo",
-          "headline": "minimind: train a 64M-parameter language model from scratch in about two hours",
-          "lede": "Open source and usable anywhere; no subscription needed.",
-          "detail": "The GitHub project by jingyaogong is a training walk-through for a tiny LLM. It was on the GitHub trending list on 4 Dec; no star counts were reported in the digest.\nWhy it matters: A cheap way to understand pretraining on your own GPU, handy for explaining LLMs to clients.\nAction: Run it over a weekend on one GPU if you want hands-on training knowledge.\nTake: A teaching toy, not a model you will use. Fun, low priority.\nYour plans: local only.",
+          "tag": "Model",
+          "headline": "Nanbeige4.3-3B: 4B open model with 512K context, GGUF ready for Ollama",
+          "lede": "Open-weight under Apache-2.0, so usable in Germany and fully local; the model card lists English and Chinese only, not German.",
+          "detail": "About 4B parameters (3B non-embedding), 512K context, with a separate GGUF repo that supports Ollama, llama.cpp and LM Studio. Self-reported scores include GPQA Diamond 89.4, AIME 2026 95.1 and SWE-bench Pro 67.9. Artificial Analysis rates it the best open model under 20B parameters, per a secondary roundup. The card gives no hardware guidance, but a 4B model fits on almost any GPU in quantised form.\nWhy it matters: A small fast model for local agents and scripts on your GPUs, with no data leaving the homelab.\nAction: Pull the GGUF in Ollama and test it on one real task of yours, with a German prompt, before trusting any benchmark.\nTake: The benchmark numbers are self-reported and surprisingly high for 4B. Treat them as marketing until you have run it; skip it for German-language work.\nYour plans: Local only (free).",
           "sources": [
             {
-              "name": "GitHub",
-              "url": "https://github.com/jingyaogong/minimind",
-              "date": "04.12.2026"
+              "name": "Hugging Face model card",
+              "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+              "date": "09.12.2026"
+            },
+            {
+              "name": "AI Compass",
+              "url": "https://ashutoshai.com/ai-compass/2026/12/09/nanbeige-nanbeige4-3-3b-open-agent-model/",
+              "date": "09.12.2026"
             }
           ]
         }
       ]
     },
     {
-      "id": "big-picture",
-      "name": "Big picture",
-      "color": "#5b5751",
-      "count": 1,
+      "id": "media",
+      "name": "Image, video & audio",
+      "color": "#c2417a",
+      "count": 2,
       "items": [
         {
-          "id": "big-picture-01",
+          "id": "media-01",
           "num": 1,
           "featured": false,
-          "tag": "Pricing",
-          "headline": "Memory shortage: PCs and phones to cost about 16% more in 2027; TSMC adds $100B in Arizona",
-          "lede": "Hardware prices in Germany will keep rising; ComputerBase's headline points to roughly 16% for PC systems in 2027.",
-          "detail": "The memory shortage is cutting PC and phone unit sales while lifting prices. TechCrunch reports TSMC adding another $100B to its Arizona fab because chip demand stays high. The second item is US capital spending with no direct German effect.\nWhy it matters: Matters for any GPU, RAM or NAS purchase for your homelab.\nAction: If you plan a GPU or RAM upgrade, buy before Q1 2027 rather than waiting.\nTake: Inference from the report, not a price quote: waiting is unlikely to be cheaper. Do not buy for the sake of it.\nYour plans: local only.",
+          "tag": "Model",
+          "headline": "Nano Banana 3: Google's image model edits objects and layers, free in Germany",
+          "lede": "Rolling out globally from 8 December in the Gemini app, Google Search and Gemini Notebook; a German free account reportedly already shows it.",
+          "detail": "New: tap or describe an object and edit only it, split a flat image into background, object and text layers, recolour by hex code, change fonts by name, transparent backgrounds. Editable SVG output is in the API and Flow. Native 1K and 2K, upscaling to 4K and 8K. Every image carries SynthID and C2PA credentials. Pro and Ultra get higher limits, Google Pics and the model inside Docs, Slides and Drive.\nWhy it matters: Layer splitting and transparent PNGs cover much of what you now do in a separate editor. You already pay for AI Pro.\nAction: Try layer split and transparent export on one of your existing images. Check the limits on your Pro plan before building a workflow on it.\nTake: Genuinely useful editing features, not just a quality bump. Pricing and exact per-plan limits are not published in the launch post.\nYour plans: Google AI Pro: yes, higher limits. Free tier: yes, with lower limits. API: paid tier.",
           "sources": [
             {
-              "name": "ComputerBase",
-              "url": "https://www.computerbase.de/news/pc-systeme/speicherkrise-pc-systeme-werden-2027-noch-mal-16-prozent-teurer.100670/",
-              "date": "04.12.2026"
+              "name": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+              "date": "08.12.2026"
             },
             {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-              "date": "04.12.2026"
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+              "date": "08.12.2026"
+            }
+          ]
+        },
+        {
+          "id": "media-02",
+          "num": 2,
+          "featured": false,
+          "tag": "Model",
+          "headline": "Midjourney V9: longer prompts, better text, 4K upscaler",
+          "lede": "Default on web and Discord now; no Germany-specific restriction is reported and no public API exists.",
+          "detail": "V9 accepts prompts up to four times longer than V8.2, handles paragraph-length typography better and adds a thinking mode, directional tiling and a 4096 px upscaler. The web app gets live prompt-bar previews and shared folders. You can switch back to V8.2. No price change announced. Midjourney's own page did not load for this issue, so the details come from a secondary roundup.\nWhy it matters: Only relevant if Midjourney is part of your image workflow next to Gemini; it has no local or API option for automation.\nAction: If you already have a subscription, compare V9 against Nano Banana 3 on one prompt. Otherwise ignore.\nTake: A normal version bump. Nano Banana 3 is the more interesting release this week for your setup.\nYour plans: Separate Midjourney subscription; not included in any of your plans.",
+          "sources": [
+            {
+              "name": "AI Compass",
+              "url": "https://ashutoshai.com/ai-compass/2026/12/09/midjourney-v9-image-model-4k-upscaler/",
+              "date": "09.12.2026"
+            },
+            {
+              "name": "Midjourney (primary)",
+              "url": "https://www.midjourney.com/updates/version-9",
+              "date": "09.12.2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "name": "Work & consulting",
+      "color": "#b7841f",
+      "count": 2,
+      "items": [
+        {
+          "id": "work-01",
+          "num": 1,
+          "featured": false,
+          "tag": "Security",
+          "headline": "Claude Enterprise adds Microsoft Purview label blocking, now generally available",
+          "lede": "Global feature for Claude Enterprise from 9 December; the page names no German restrictions.",
+          "detail": "Owners connect a Microsoft Entra tenant and pick sensitivity labels to block; Claude then will not act on labelled files and emails in the Microsoft 365 connector or the Word, Excel, PowerPoint and Outlook add-ins. In beta: file checks via inference hooks that can deny uploads by label or content, and label IDs in the Compliance API for your SIEM. The Enterprise security center is also generally available.\nWhy it matters: Sopra is introducing Claude Enterprise, and German clients on Microsoft 365 will ask how confidential labels are respected before they allow Claude.\nAction: Use this as a checklist item in Claude Enterprise rollout talks: label blocking, SIEM logging, security center. Ask Sopra whether it is switched on.\nTake: A real answer to a standard objection from compliance teams. Blocking does not change access in Microsoft 365 and does not cover every file or surface.\nYour plans: Claude Enterprise only (Sopra work access if enabled). Not in Claude Max.",
+          "sources": [
+            {
+              "name": "Claude",
+              "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+              "date": "09.12.2026"
+            }
+          ]
+        },
+        {
+          "id": "work-02",
+          "num": 2,
+          "featured": false,
+          "tag": "Availability",
+          "headline": "Google's Gemini work agent expands globally and lets admins opt in to Claude",
+          "lede": "Google says \"globally\" without naming Germany or the EU; personal Google One accounts are reportedly excluded.",
+          "detail": "The agent runs in Workspace (including the Gmail AI Inbox) and connects to Jira, Microsoft 365, Salesforce, ServiceNow and Slack. Administrators can opt in to Claude Opus 5.5 and Sonnet 5.5 next to Gemini 4 models; OpenAI models follow in preview next week. \"Minis\" (personal and team coworker agents) are in preview. Google's post names no plans or prices; a secondary roundup lists Business Starter, Standard, Plus and self-serve Team plans.\nWhy it matters: Clients on Workspace now get a Gemini agent that can run on Claude models, which blurs the usual Claude-versus-Gemini choice in a rollout.\nAction: For Workspace clients, ask where processing happens for the Claude option, and whether it passes their data-processing review. Nothing to do for your own AI Pro.\nTake: Marketing-heavy and light on German details. Hold off recommending it until EU processing is documented.\nYour plans: Google AI Pro (family): not included. Workspace Business plans: yes, reportedly. Sopra: unknown.",
+          "sources": [
+            {
+              "name": "Google blog",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+              "date": "09.12.2026"
+            },
+            {
+              "name": "AI Compass",
+              "url": "https://ashutoshai.com/ai-compass/2026/12/09/google-gemini-agent-workspace-minis/",
+              "date": "09.12.2026"
             }
           ]
         }
