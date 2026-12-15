@@ -1,106 +1,53 @@
 {
   "schemaVersion": 1,
-  "issueDate": "2026-12-11",
-  "kw": 50,
+  "issueDate": "2026-12-15",
+  "kw": 51,
   "year": 2026,
-  "period": "Tue 8 – Thu 10 December 2026",
-  "generated": "2026-12-11T06:55:00",
+  "period": "Fri 11 – Mon 14 December 2026",
+  "generated": "2026-12-15T06:38:00",
   "summary": [
     {
-      "text": "Hugging Face swapped its SSH host keys on 9 December: verify fingerprints before you accept the host-key warning.",
+      "text": "Update Claude Code to 2.1.345 or later on every SSH host, or sessions may stop connecting.",
+      "href": "#act-01"
+    },
+    {
+      "text": "Export your Dispatch data from Claude Desktop; Cowork retired it on 11 December.",
       "href": "#act-02"
     },
     {
-      "text": "Claude Duet is open in 150+ countries but not in Germany or the EEA, with no date.",
-      "href": "#my-stack-01"
-    },
-    {
-      "text": "Google's Ultra coding-agent pilot excludes family-shared AI Pro: stay on Pro.",
-      "href": "#act-01"
+      "text": "GPT-6.3 Astra is out with the same API price and a day-long persistent mode, but EU availability is unconfirmed, so do not switch yet.",
+      "href": "#models-01"
     }
   ],
   "rollouts": [],
-  "prevHref": "archiv/2026-12-08-tue.html",
-  "categoryCount": 5,
-  "itemCount": 12,
+  "prevHref": "archiv/2026-12-11-fri.html",
+  "categoryCount": 4,
+  "itemCount": 5,
   "labs": [
     {
       "id": "my-stack",
       "name": "Claude & Gemini in Germany",
       "color": "#b5512f",
-      "count": 4,
+      "count": 1,
       "items": [
         {
           "id": "my-stack-01",
           "num": 1,
           "featured": false,
-          "tag": "Availability",
-          "headline": "Claude Duet leaves preview in 150+ countries, but not in Germany",
-          "lede": "Not available in Germany or the rest of the EEA yet; Anthropic says the EEA is next but gives no date.",
-          "detail": "Duet is Anthropic's always-on work agent on Claude Opus 5.5: it watches connected mail, calendars and chats, can start tasks itself and has its own cloud browser and computer. It is now open on Pro, Max, Ultra and Team without a waitlist (iOS, Android, Mac, web); Enterprise via private beta on request. OpenAI's Dots and Meta's Muse are already live in the EU.\nWhy it matters: You pay for Max, so Duet would be included, but it shares your Claude and Claude Code usage limits and heavy tasks eat more of that budget.\nAction: Wait. Do not use a VPN or a foreign account to get around the region block: that breaks the terms and puts work data into an agent that is not cleared for the EU.\nTake: Another US-first launch for Germany. Nothing to do until a EEA date appears.\nYour plans: Claude Max: yes, once available in Germany. Sopra work access: not yet (Enterprise beta only on request).",
+          "tag": "Feature",
+          "headline": "Claude Code gets session continuity; new third-party admin controls",
+          "lede": "Claude Code can now resume where you left off, and admins get new 3P controls for Claude Code and Claude Desktop; the release notes list no regional limit, so treat it as available in Germany.",
+          "detail": "Announced 12 December. A VS Code update on 13 December lets you ask Claude why a build failed without pasting the terminal output. The 3P controls matter for organisations that run Claude through Bedrock, Vertex or Foundry; the notes give no further detail.\nWhy it matters: You work in Claude Code daily, and the admin controls are what a Sopra Enterprise rollout will lean on.\nAction: Update Claude Code and VS Code extension; try picking up an old session. Ask Sopra IT whether the 3P admin controls are part of their setup.\nTake: Useful quality-of-life, not a headline. The admin controls are the more interesting half for consulting work, but the notes are thin.\nYour plans: Claude Max: yes. Sopra work access: depends on the Enterprise setup and admin policy.",
           "sources": [
             {
-              "name": "The Decoder",
-              "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-              "date": "10.12.2026"
-            }
-          ]
-        },
-        {
-          "id": "my-stack-02",
-          "num": 2,
-          "featured": false,
-          "tag": "Policy",
-          "headline": "Anthropic bars Claude from helping break real-world cryptography",
-          "lede": "Global usage-policy change dated 8 December, so it applies in Germany as well.",
-          "detail": "Anthropic cites the accelerating mathematical capabilities of advanced models. The policy now also covers devising new ways to defeat encryption or solving the maths that security systems rely on. This follows the joint Anthropic/OpenAI statement last weekend about weaknesses in some of the maths behind encryption, which both say are no immediate threat. No enforcement details are given.\nWhy it matters: If you do security work or client crypto reviews with Claude Code, requests about breaking schemes may now be refused; defensive work (inventory, migration to post-quantum) is not affected as far as the policy text reported goes.\nAction: Check your own prompts for pen-test or crypto-analysis work. Keep a local model as fallback for legitimate research.\nTake: Expected, and mostly signalling. The real story is still the undisclosed findings, not the policy line.\nYour plans: Applies to Claude Max, Claude Enterprise via Sopra and the API alike.",
-          "sources": [
-            {
-              "name": "BNN Bloomberg (AP)",
-              "url": "https://www.bnnbloomberg.ca/markets/crypto/2026/12/08/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development/",
-              "date": "08.12.2026"
+              "name": "Releasebot: Claude",
+              "url": "https://releasebot.io/updates/anthropic/claude",
+              "date": "12.12.2026"
             },
             {
-              "name": "Claude release notes",
-              "url": "https://support.anthropic.com/en/articles/12138966-release-notes",
-              "date": "08.12.2026"
-            }
-          ]
-        },
-        {
-          "id": "my-stack-03",
-          "num": 3,
-          "featured": false,
-          "tag": "Feature",
-          "headline": "Claude Tag is generally available in Slack for Team and Enterprise",
-          "lede": "Available on Team and Enterprise; the page does not say anything about Germany or the EU and states that there is no data residency.",
-          "detail": "Teams tag Claude in channels or let it monitor one to triage, investigate and finish work; it can open draft pull requests on GitHub and run Snowflake queries. New: personal connectors, group DMs, Slack Connect controls and, on Enterprise, delegated administration plus a beta Claude Tag API. Not available with zero data retention, customer-managed keys or the HIPAA setup. Anthropic also published its Workload Authorization Grant (WAG), an open standard for short-lived per-agent credentials, in public beta in Tag.\nWhy it matters: If the Sopra Claude Enterprise plan comes with Slack, this is the first real chat-based agent your colleagues would see; clients on Slack may ask about it.\nAction: When Sopra's rollout details arrive, ask whether Tag is enabled and where data is processed. Skip it for personal use.\nTake: Useful for teams already in Slack. The missing data-residency answer is the catch for German clients.\nYour plans: Not in Claude Max. Needs Team or Enterprise (usage-billed). Sopra work access: depends on their tenant settings.",
-          "sources": [
-            {
-              "name": "Claude",
-              "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-              "date": "08.12.2026"
-            },
-            {
-              "name": "Claude (WAG)",
-              "url": "https://claude.com/resources/articles/workload-authorization-grant",
-              "date": "08.12.2026"
-            }
-          ]
-        },
-        {
-          "id": "my-stack-04",
-          "num": 4,
-          "featured": false,
-          "tag": "Feature",
-          "headline": "Async tools are generally available in the Claude API",
-          "lede": "Global API feature from 9 December; Claude can keep working while a slow tool call runs.",
-          "detail": "Your application marks a tool result as arriving later and sends it when ready, so tests or large searches do not block the agent. Generally available in the Messages API, public beta in Claude Managed Agents, for Claude Opus 4.8 and newer. On Amazon Bedrock and Microsoft Foundry only the Messages API supports it.\nWhy it matters: Relevant if you build your own agents or MCP-heavy workflows on the API. The page says nothing about Claude Code itself.\nAction: Try it only if you already have an API agent with slow tools. Otherwise ignore.\nTake: Solid plumbing for agent builders, nothing for daily chat or Claude Code users.\nYour plans: Needs API (paid). Not part of Claude Max.",
-          "sources": [
-            {
-              "name": "Claude",
-              "url": "https://claude.com/resources/articles/async-tools",
-              "date": "09.12.2026"
+              "name": "Releasebot: Claude (VS Code)",
+              "url": "https://releasebot.io/updates/anthropic/claude",
+              "date": "13.12.2026"
             }
           ]
         }
@@ -116,20 +63,20 @@
           "id": "act-01",
           "num": 1,
           "featured": false,
-          "tag": "Plan",
-          "headline": "Google AI Ultra pilot for third-party coding agents: not a reason to upgrade",
-          "lede": "A 30-day pilot until 9 January 2027; Germany is not named or excluded, and shared family members and AI Pro are not eligible.",
-          "detail": "Personal AI Ultra subscribers on a personal @gmail.com account (or the paying family manager) get a separate monthly allowance for Gemini 4 Neon, Carbon, Hydrogen and Gemini 3.5 Flash-Lite in seven listed agents: Amp, fx (Vercel), Hermes Agent, omp, OpenClaw, OpenCode and Pi. Requests fall under the unpaid-services terms, so prompts and code may be logged and used for model development. Re-authentication every 7 days; Search grounding, Deep Research and image generation do not work.\nWhy it matters: You are weighing Pro against Ultra. This does not change that decision: your family-shared Pro plan is excluded, and none of your main tools (Claude Code, Gemini CLI) are on the list.\nAction: Stay on AI Pro. Revisit Ultra only if Google makes this permanent and adds Gemini CLI or a tool you use. Never send client code through it.\nTake: A time-limited promo with logging attached. Do not pay for Ultra because of it.\nYour plans: Google AI Pro (family-shared): not eligible. Google AI Ultra: yes, with the limits above. Claude Max, Microsoft 365 Family, Sopra: not relevant.",
+          "tag": "Update",
+          "headline": "Claude Code 2.1.345: update before SSH sessions stop connecting",
+          "lede": "Claude Code 2.1.345 (11 December) is required on SSH hosts, and it switches models automatically on cryptanalysis requests; no German restriction listed.",
+          "detail": "SSH hosts need this version to stay reachable once the desktop app updates. It also adds /workflows resume, Entra ID (Foundry) and Vertex Workforce Identity sign-in, and renames /release-notes to /changelog. Prompts that safeguards flag as cryptanalysis now fall back (Fable 5.2 to 5.1, Opus 5.5 to Opus 5). Claude Code 2.1.346 followed on 12 December: macOS sandbox.allowNewRepositories, new OpenTelemetry error fields (failed turns now carry an error status), and claude -p exits with 1 when a skill cannot build its prompt.\nWhy it matters: If you run Claude Code on the VPS or homelab over SSH, an old version can lock you out of sessions. The exit-code change can break scripts and routines that call claude -p.\nAction: Run the update on every SSH host first, then on the desktop. Check any cron or routine that uses claude -p for the new exit code.\nTake: Boring but real: this is the kind of update that breaks things on a Tuesday morning.\nYour plans: Claude Max: included.",
           "sources": [
             {
-              "name": "Google AI Studio docs",
-              "url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps",
-              "date": "09.12.2026"
+              "name": "Releasebot: Anthropic",
+              "url": "https://releasebot.io/updates/anthropic",
+              "date": "11.12.2026"
             },
             {
-              "name": "AI Compass",
-              "url": "https://ashutoshai.com/ai-compass/2026/12/09/google-ai-ultra-third-party-coding-pilot/",
-              "date": "09.12.2026"
+              "name": "Releasebot: Anthropic",
+              "url": "https://releasebot.io/updates/anthropic",
+              "date": "12.12.2026"
             }
           ]
         },
@@ -137,15 +84,15 @@
           "id": "act-02",
           "num": 2,
           "featured": false,
-          "tag": "Security",
-          "headline": "Hugging Face rotated its SSH host keys on 9 December; expect a host-key warning",
-          "lede": "Applies to everyone using Git over SSH with hf.co, Spaces or Jobs, including in Germany; HTTPS and tokens are unaffected.",
-          "detail": "From 09:00 UTC on 9 December the keys for hf.co, ssh.hf.space and ssh.hf.jobs changed and now include a post-quantum host key. SHA-1 RSA signatures and DSA keys are refused; the hybrid key exchange mlkem768x25519 has been live since 3 December. Published new fingerprints are in the blog post.\nWhy it matters: Your homelab scripts, CI jobs or model pulls over SSH will stop with \"REMOTE HOST IDENTIFICATION HAS CHANGED\". After last week's report of malicious GGUF files, do not click through blindly.\nAction: If you use git@hf.co: compare the fingerprint with the blog post, run ssh-keygen -R for the old entry, add the new lines. Add the post-quantum lines only on OpenSSH 10.6 or newer; on 10.2p1 ssh-keygen -R reportedly fails on files that contain them. Switch any DSA key to Ed25519.\nTake: Routine, but the warning is exactly what an attacker would also trigger. Verify against the official post.\nYour plans: Free.",
+          "tag": "Retirement",
+          "headline": "Dispatch in Cowork is retired; save your data from Claude Desktop",
+          "lede": "Anthropic retired Dispatch in Cowork on 11 December; the data can still be saved from Claude Desktop for a limited time, and no German exception is mentioned.",
+          "detail": "The notes give no deadline for saving. The same day the status page switched to uptime based on the share of successful requests, reported separately for each API model class, claude.ai and Claude Code.\nWhy it matters: If you used Dispatch for anything you want to keep, the export window is open but undated.\nAction: Open Claude Desktop and export Dispatch data now if you used it. Otherwise ignore.\nTake: Retire-without-date warnings are easy to miss; do it today or write it off.\nYour plans: Claude Max: affected if you used Dispatch.",
           "sources": [
             {
-              "name": "Hugging Face blog",
-              "url": "https://huggingface.co/blog/ssh-post-quantum",
-              "date": "09.12.2026"
+              "name": "Releasebot: Anthropic",
+              "url": "https://releasebot.io/updates/anthropic",
+              "date": "11.12.2026"
             }
           ]
         }
@@ -155,92 +102,21 @@
       "id": "models",
       "name": "Other models: usable in Germany?",
       "color": "#2f6ddb",
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "id": "models-01",
           "num": 1,
           "featured": false,
           "tag": "Model",
-          "headline": "UK AISI: open-weight Kimi K3.1 Pro matches Claude Mythos 5 on cyber ranges",
-          "lede": "Open-weight (weights public since November), so no German availability issue; the model is far too large for home GPUs.",
-          "detail": "AISI says it is the first open-weight model at this level. On the 23-step \"Doing Life\" range Kimi completed it in 3 of 10 runs versus 2 of 10 for Mythos 5; on \"Doing Life Advanced\" it solved 1 of 10; neither solved the hardest range. Kimi refused none of the cyber tasks, and solves cost about $42 via API. AISI puts the open-weight lag at 4 to 7 months, down from 6 to 10 in 2025. Caveats: no active defenders, only 10 to 12 attempts per range.\nWhy it matters: Clients in energy and utilities will ask what attackers can now do with free models. Your own Claude access has cyber safeguards that open weights simply do not have.\nAction: Use the AISI post when a client asks about AI-assisted attacks. Do not use Moonshot's own API for client data: the sources do not say where it is processed.\nTake: A credible, UK-government-backed data point, but small samples on ranges without defenders. Read it as \"the gap is closing\", not \"Kimi is better\".\nYour plans: Local only in theory (very large); otherwise needs API (paid).",
+          "headline": "OpenAI GPT-6.3 Astra: same API price, 24-hour persistent mode in Codex",
+          "lede": "GPT-6.3 Astra launched on 11 December for ChatGPT Plus, Pro, Business, Edu and Enterprise; German and EU status is not confirmed, and an OpenRouter listing shows no EU-regional routing.",
+          "detail": "API model ID gpt-6.3-astra at $8 per million input and $40 per million output tokens (cached input $0.40), unchanged from GPT-6.2 Astra; no EUR price. Persistent mode in Codex and the Responses API lets the model work on one request for hours or over a day. Plus, Pro and Business get three times the Astra usage of GPT-6.2. OpenAI says it costs $4.40 per task on Terminal-Bench 4.1 against $49.98 for Claude Fable 5.2, a vendor claim. No open weights, so cloud only.\nWhy it matters: It is the direct competitor to Claude Code, and the price claim, if it holds, changes the cost picture for long agent runs. For client work, EU data processing is the open question.\nAction: Do not switch. If a client asks, check data residency before recommending it; if curious, run one long task in Codex on a free trial or work account and compare cost with Claude Code.\nTake: Vendor benchmark cost numbers are marketing until you reproduce them. Persistent mode is the interesting part; unattended day-long runs are also how you get a large bill.\nYour plans: Claude Max, Google AI Pro, Microsoft 365 Family: not included. Needs ChatGPT Plus or higher, or the paid API.",
           "sources": [
             {
-              "name": "UK AISI",
-              "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-              "date": "08.12.2026"
-            }
-          ]
-        },
-        {
-          "id": "models-02",
-          "num": 2,
-          "featured": false,
-          "tag": "Model",
-          "headline": "Nanbeige4.3-3B: 4B open model with 512K context, GGUF ready for Ollama",
-          "lede": "Open-weight under Apache-2.0, so usable in Germany and fully local; the model card lists English and Chinese only, not German.",
-          "detail": "About 4B parameters (3B non-embedding), 512K context, with a separate GGUF repo that supports Ollama, llama.cpp and LM Studio. Self-reported scores include GPQA Diamond 89.4, AIME 2026 95.1 and SWE-bench Pro 67.9. Artificial Analysis rates it the best open model under 20B parameters, per a secondary roundup. The card gives no hardware guidance, but a 4B model fits on almost any GPU in quantised form.\nWhy it matters: A small fast model for local agents and scripts on your GPUs, with no data leaving the homelab.\nAction: Pull the GGUF in Ollama and test it on one real task of yours, with a German prompt, before trusting any benchmark.\nTake: The benchmark numbers are self-reported and surprisingly high for 4B. Treat them as marketing until you have run it; skip it for German-language work.\nYour plans: Local only (free).",
-          "sources": [
-            {
-              "name": "Hugging Face model card",
-              "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
-              "date": "09.12.2026"
-            },
-            {
-              "name": "AI Compass",
-              "url": "https://ashutoshai.com/ai-compass/2026/12/09/nanbeige-nanbeige4-3-3b-open-agent-model/",
-              "date": "09.12.2026"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "media",
-      "name": "Image, video & audio",
-      "color": "#c2417a",
-      "count": 2,
-      "items": [
-        {
-          "id": "media-01",
-          "num": 1,
-          "featured": false,
-          "tag": "Model",
-          "headline": "Nano Banana 3: Google's image model edits objects and layers, free in Germany",
-          "lede": "Rolling out globally from 8 December in the Gemini app, Google Search and Gemini Notebook; a German free account reportedly already shows it.",
-          "detail": "New: tap or describe an object and edit only it, split a flat image into background, object and text layers, recolour by hex code, change fonts by name, transparent backgrounds. Editable SVG output is in the API and Flow. Native 1K and 2K, upscaling to 4K and 8K. Every image carries SynthID and C2PA credentials. Pro and Ultra get higher limits, Google Pics and the model inside Docs, Slides and Drive.\nWhy it matters: Layer splitting and transparent PNGs cover much of what you now do in a separate editor. You already pay for AI Pro.\nAction: Try layer split and transparent export on one of your existing images. Check the limits on your Pro plan before building a workflow on it.\nTake: Genuinely useful editing features, not just a quality bump. Pricing and exact per-plan limits are not published in the launch post.\nYour plans: Google AI Pro: yes, higher limits. Free tier: yes, with lower limits. API: paid tier.",
-          "sources": [
-            {
-              "name": "Google blog",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-              "date": "08.12.2026"
-            },
-            {
-              "name": "9to5Google",
-              "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
-              "date": "08.12.2026"
-            }
-          ]
-        },
-        {
-          "id": "media-02",
-          "num": 2,
-          "featured": false,
-          "tag": "Model",
-          "headline": "Midjourney V9: longer prompts, better text, 4K upscaler",
-          "lede": "Default on web and Discord now; no Germany-specific restriction is reported and no public API exists.",
-          "detail": "V9 accepts prompts up to four times longer than V8.2, handles paragraph-length typography better and adds a thinking mode, directional tiling and a 4096 px upscaler. The web app gets live prompt-bar previews and shared folders. You can switch back to V8.2. No price change announced. Midjourney's own page did not load for this issue, so the details come from a secondary roundup.\nWhy it matters: Only relevant if Midjourney is part of your image workflow next to Gemini; it has no local or API option for automation.\nAction: If you already have a subscription, compare V9 against Nano Banana 3 on one prompt. Otherwise ignore.\nTake: A normal version bump. Nano Banana 3 is the more interesting release this week for your setup.\nYour plans: Separate Midjourney subscription; not included in any of your plans.",
-          "sources": [
-            {
-              "name": "AI Compass",
-              "url": "https://ashutoshai.com/ai-compass/2026/12/09/midjourney-v9-image-model-4k-upscaler/",
-              "date": "09.12.2026"
-            },
-            {
-              "name": "Midjourney (primary)",
-              "url": "https://www.midjourney.com/updates/version-9",
-              "date": "09.12.2026"
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+              "date": "11.12.2026"
             }
           ]
         }
@@ -250,42 +126,21 @@
       "id": "work",
       "name": "Work & consulting",
       "color": "#b7841f",
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "id": "work-01",
           "num": 1,
           "featured": false,
-          "tag": "Security",
-          "headline": "Claude Enterprise adds Microsoft Purview label blocking, now generally available",
-          "lede": "Global feature for Claude Enterprise from 9 December; the page names no German restrictions.",
-          "detail": "Owners connect a Microsoft Entra tenant and pick sensitivity labels to block; Claude then will not act on labelled files and emails in the Microsoft 365 connector or the Word, Excel, PowerPoint and Outlook add-ins. In beta: file checks via inference hooks that can deny uploads by label or content, and label IDs in the Compliance API for your SIEM. The Enterprise security center is also generally available.\nWhy it matters: Sopra is introducing Claude Enterprise, and German clients on Microsoft 365 will ask how confidential labels are respected before they allow Claude.\nAction: Use this as a checklist item in Claude Enterprise rollout talks: label blocking, SIEM logging, security center. Ask Sopra whether it is switched on.\nTake: A real answer to a standard objection from compliance teams. Blocking does not change access in Microsoft 365 and does not cover every file or surface.\nYour plans: Claude Enterprise only (Sopra work access if enabled). Not in Claude Max.",
+          "tag": "Compliance",
+          "headline": "Claude Compliance API can now delete projects and their files",
+          "lede": "The Claude Developer Platform Compliance API can delete projects and their files in the new projects experience (11 December); no German restriction is listed.",
+          "detail": "Deleting a project also deletes its remote sessions, so anything that must be kept has to be exported first. The notes do not say whether deletion is final or soft.\nWhy it matters: Deletion is what works councils and data protection officers ask for first when an Enterprise rollout is planned, and Sopra is introducing Claude Enterprise.\nAction: Add it to the retention and deletion checklist for Claude Enterprise clients; test on a throwaway project before promising anything.\nTake: A small line in release notes, but a genuine checkbox for GDPR conversations. Verify the behaviour yourself.\nYour plans: Enterprise and API only; not in Claude Max.",
           "sources": [
             {
-              "name": "Claude",
-              "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
-              "date": "09.12.2026"
-            }
-          ]
-        },
-        {
-          "id": "work-02",
-          "num": 2,
-          "featured": false,
-          "tag": "Availability",
-          "headline": "Google's Gemini work agent expands globally and lets admins opt in to Claude",
-          "lede": "Google says \"globally\" without naming Germany or the EU; personal Google One accounts are reportedly excluded.",
-          "detail": "The agent runs in Workspace (including the Gmail AI Inbox) and connects to Jira, Microsoft 365, Salesforce, ServiceNow and Slack. Administrators can opt in to Claude Opus 5.5 and Sonnet 5.5 next to Gemini 4 models; OpenAI models follow in preview next week. \"Minis\" (personal and team coworker agents) are in preview. Google's post names no plans or prices; a secondary roundup lists Business Starter, Standard, Plus and self-serve Team plans.\nWhy it matters: Clients on Workspace now get a Gemini agent that can run on Claude models, which blurs the usual Claude-versus-Gemini choice in a rollout.\nAction: For Workspace clients, ask where processing happens for the Claude option, and whether it passes their data-processing review. Nothing to do for your own AI Pro.\nTake: Marketing-heavy and light on German details. Hold off recommending it until EU processing is documented.\nYour plans: Google AI Pro (family): not included. Workspace Business plans: yes, reportedly. Sopra: unknown.",
-          "sources": [
-            {
-              "name": "Google blog",
-              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-              "date": "09.12.2026"
-            },
-            {
-              "name": "AI Compass",
-              "url": "https://ashutoshai.com/ai-compass/2026/12/09/google-gemini-agent-workspace-minis/",
-              "date": "09.12.2026"
+              "name": "Releasebot: Anthropic",
+              "url": "https://releasebot.io/updates/anthropic",
+              "date": "11.12.2026"
             }
           ]
         }
