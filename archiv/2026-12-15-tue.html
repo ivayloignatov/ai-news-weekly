@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Weekly — KW 51 / 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,900&family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfbfc;--panel:#ffffff;--ink:#15171d;--dim:#5a6070;--faint:#9aa0ad;--rule:#e7e9ef;--rule2:#dde0e8;
+  --fd:"Fraunces",Georgia,serif;--fb:"Hanken Grotesk",system-ui,sans-serif;--fm:"JetBrains Mono",monospace;}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;padding:0 30px}
+.mast{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;padding:30px 0 20px;flex-wrap:wrap}
+.brand{font-family:var(--fd);font-size:28px;font-weight:900;letter-spacing:-.02em;line-height:1;display:flex;align-items:center;gap:11px}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:#b5512f}
+.mast-meta{font-family:var(--fm);font-size:12px;color:var(--dim);letter-spacing:.02em;text-align:right;line-height:1.7}
+.mast-meta b{color:var(--ink);font-weight:500}
+/* sticky horizontal nav */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(251,251,252,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);transition:box-shadow .2s,border-color .2s}
+.topbar.stuck{box-shadow:0 6px 20px -16px rgba(0,0,0,.5);border-color:var(--rule2)}
+.nav{max-width:880px;margin:0 auto;padding:11px 30px;display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.nav-label{font-family:var(--fm);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--faint);margin-right:8px}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:600;font-size:13.5px;border:1px solid transparent;transition:background .15s,color .15s,border-color .15s}
+.chip .od{width:8px;height:8px;border-radius:50%;flex:none;background:var(--oc)}
+.chip .oc{font-family:var(--fm);font-size:11.5px;font-weight:500;color:var(--faint)}
+.chip:hover{border-color:var(--rule2)}
+.chip.active{background:var(--oc);color:#fff;border-color:var(--oc)}
+.chip.active .od{background:#fff}
+.chip.active .oc{color:rgba(255,255,255,.82)}
+/* content */
+.lab{padding:38px 0 14px;scroll-margin-top:74px}
+.lab+.lab{border-top:1px solid var(--rule)}
+.lab-head{display:flex;align-items:center;gap:11px;margin-bottom:18px}
+.lab-dot{width:11px;height:11px;border-radius:50%;background:var(--c)}
+.lab-name{font-family:var(--fd);font-size:22px;font-weight:600;letter-spacing:-.01em}
+.lab-count{margin-left:auto;font-family:var(--fm);font-size:11px;color:var(--faint)}
+.item{display:grid;grid-template-columns:36px 1fr;gap:15px;padding:18px 0;border-top:1px solid var(--rule)}
+.item:first-of-type{border-top:none}
+.inum{font-family:var(--fm);font-size:12px;color:var(--faint);font-weight:500;padding-top:3px}
+.irow{display:flex;align-items:center;gap:10px;margin-bottom:7px;flex-wrap:wrap}
+.tag{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--c);background:var(--ctint);padding:3px 8px;border-radius:4px}
+.item h3{font-family:var(--fb);font-size:17.5px;font-weight:700;line-height:1.32;letter-spacing:-.005em;margin-bottom:5px;text-wrap:pretty}
+.lede{color:var(--ink);font-weight:600;font-size:15px;margin-bottom:5px;text-wrap:pretty}
+.detail{color:var(--dim);font-size:14.5px;margin-bottom:11px;text-wrap:pretty}
+.item.featured{background:var(--panel);border:1px solid var(--rule2);border-left:3px solid var(--c);border-radius:11px;padding:20px 22px;margin-bottom:6px;display:block}
+.item.featured .inum{display:none}
+.item.featured .eyebrow{font-family:var(--fm);font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--c);margin-bottom:11px;display:flex;align-items:center;gap:8px}
+.item.featured h3{font-family:var(--fd);font-size:23px;font-weight:600;line-height:1.22;margin-bottom:11px;letter-spacing:-.01em}
+.item.featured .lede{font-size:16.5px}
+.item.featured .detail{font-size:15px}
+.sources{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
+.src{font-family:var(--fm);font-size:10.5px;color:var(--dim);text-decoration:none;border:1px solid var(--rule2);border-radius:5px;padding:4px 9px;display:inline-flex;gap:7px;align-items:center;background:var(--panel);transition:all .16s}
+.src:hover{border-color:var(--c);color:var(--ink)}
+.src::before{content:"↗";color:var(--c)}
+.src-date{color:var(--faint)}
+.brief,.rollouts{margin:30px 0 4px;padding:18px 22px;background:var(--panel);border:1px solid var(--rule2);border-radius:11px}
+.brief{border-left:3px solid #b5512f}
+.brief h2,.rollouts h2{font-family:var(--fm);font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.brief ul,.rollouts ul{padding-left:18px}
+.brief li{font-weight:600;font-size:15.5px;margin-bottom:6px}
+.rollouts li{font-size:14.5px;color:var(--dim);margin-bottom:4px}
+.brief a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule2)}
+.rollouts a{color:var(--dim)}
+footer{padding:34px 0 70px;border-top:1px solid var(--rule);margin-top:30px;display:flex;flex-direction:column;gap:18px}
+.prev-link{font-family:var(--fm);font-size:13px;color:var(--dim);text-decoration:none;display:inline-flex;align-items:center;gap:10px;align-self:flex-start;border:1px solid var(--rule2);padding:9px 15px;border-radius:7px;background:var(--panel);transition:all .18s}
+.prev-link:hover{border-color:var(--ink);color:var(--ink)}
+.meta-foot{font-family:var(--fm);font-size:11px;color:var(--faint);line-height:1.85}
+@media (max-width:560px){.item{grid-template-columns:1fr;gap:0}.inum{display:none}.nav-label{width:100%;margin-bottom:4px}}
+</style>
+</head>
+<body>
+<header class="wrap mast"><div class="brand"><span class="dot"></span>AI Weekly</div><div class="mast-meta">Week 51 · 2026<br><b>Fri 11 – Mon 14 December 2026</b> · 4 sections · 5 items</div></header>
+<div class="topbar" id="topbar"><nav class="nav"><span class="nav-label">5 items</span><a class="chip" data-chip="my-stack" href="#my-stack" style="--oc:#b5512f"><span class="od"></span>Claude &amp; Gemini in Germany<span class="oc">1</span></a><a class="chip" data-chip="act" href="#act" style="--oc:#0f9d63"><span class="od"></span>Act on this<span class="oc">2</span></a><a class="chip" data-chip="models" href="#models" style="--oc:#2f6ddb"><span class="od"></span>Other models: usable in Germany?<span class="oc">1</span></a><a class="chip" data-chip="work" href="#work" style="--oc:#b7841f"><span class="od"></span>Work &amp; consulting<span class="oc">1</span></a></nav></div>
+<main class="wrap">
+<div class="brief"><h2>Top 3 for you</h2><ul><li><a href="#act-01">Update Claude Code to 2.1.345 or later on every SSH host, or sessions may stop connecting.</a></li><li><a href="#act-02">Export your Dispatch data from Claude Desktop; Cowork retired it on 11 December.</a></li><li><a href="#models-01">GPT-6.3 Astra is out with the same API price and a day-long persistent mode, but EU availability is unconfirmed, so do not switch yet.</a></li></ul></div><section class="lab" id="my-stack" style="--c:#b5512f;--ctint:#b5512f1a"><div class="lab-head"><span class="lab-dot"></span><span class="lab-name">Claude &amp; Gemini in Germany</span><span class="lab-count">1 item</span></div><article class="item" id="my-stack-01"><div class="inum">01</div><div><div class="irow"><span class="tag">Feature</span></div><h3>Claude Code gets session continuity; new third-party admin controls</h3><p class="lede">Claude Code can now resume where you left off, and admins get new 3P controls for Claude Code and Claude Desktop; the release notes list no regional limit, so treat it as available in Germany.</p><p class="detail">Announced 12 December. A VS Code update on 13 December lets you ask Claude why a build failed without pasting the terminal output. The 3P controls matter for organisations that run Claude through Bedrock, Vertex or Foundry; the notes give no further detail.<br><b>Why it matters:</b> You work in Claude Code daily, and the admin controls are what a Sopra Enterprise rollout will lean on.<br><b>Action:</b> Update Claude Code and VS Code extension; try picking up an old session. Ask Sopra IT whether the 3P admin controls are part of their setup.<br><b>Take:</b> Useful quality-of-life, not a headline. The admin controls are the more interesting half for consulting work, but the notes are thin.<br><b>Your plans:</b> Claude Max: yes. Sopra work access: depends on the Enterprise setup and admin policy.</p><div class="sources"><a class="src" href="https://releasebot.io/updates/anthropic/claude" target="_blank" rel="noopener">Releasebot: Claude<span class="src-date">12.12.2026</span></a><a class="src" href="https://releasebot.io/updates/anthropic/claude" target="_blank" rel="noopener">Releasebot: Claude (VS Code)<span class="src-date">13.12.2026</span></a></div></div></article></section><section class="lab" id="act" style="--c:#0f9d63;--ctint:#0f9d631a"><div class="lab-head"><span class="lab-dot"></span><span class="lab-name">Act on this</span><span class="lab-count">2 items</span></div><article class="item" id="act-01"><div class="inum">01</div><div><div class="irow"><span class="tag">Update</span></div><h3>Claude Code 2.1.345: update before SSH sessions stop connecting</h3><p class="lede">Claude Code 2.1.345 (11 December) is required on SSH hosts, and it switches models automatically on cryptanalysis requests; no German restriction listed.</p><p class="detail">SSH hosts need this version to stay reachable once the desktop app updates. It also adds /workflows resume, Entra ID (Foundry) and Vertex Workforce Identity sign-in, and renames /release-notes to /changelog. Prompts that safeguards flag as cryptanalysis now fall back (Fable 5.2 to 5.1, Opus 5.5 to Opus 5). Claude Code 2.1.346 followed on 12 December: macOS sandbox.allowNewRepositories, new OpenTelemetry error fields (failed turns now carry an error status), and claude -p exits with 1 when a skill cannot build its prompt.<br><b>Why it matters:</b> If you run Claude Code on the VPS or homelab over SSH, an old version can lock you out of sessions. The exit-code change can break scripts and routines that call claude -p.<br><b>Action:</b> Run the update on every SSH host first, then on the desktop. Check any cron or routine that uses claude -p for the new exit code.<br><b>Take:</b> Boring but real: this is the kind of update that breaks things on a Tuesday morning.<br><b>Your plans:</b> Claude Max: included.</p><div class="sources"><a class="src" href="https://releasebot.io/updates/anthropic" target="_blank" rel="noopener">Releasebot: Anthropic<span class="src-date">11.12.2026</span></a><a class="src" href="https://releasebot.io/updates/anthropic" target="_blank" rel="noopener">Releasebot: Anthropic<span class="src-date">12.12.2026</span></a></div></div></article><article class="item" id="act-02"><div class="inum">02</div><div><div class="irow"><span class="tag">Retirement</span></div><h3>Dispatch in Cowork is retired; save your data from Claude Desktop</h3><p class="lede">Anthropic retired Dispatch in Cowork on 11 December; the data can still be saved from Claude Desktop for a limited time, and no German exception is mentioned.</p><p class="detail">The notes give no deadline for saving. The same day the status page switched to uptime based on the share of successful requests, reported separately for each API model class, claude.ai and Claude Code.<br><b>Why it matters:</b> If you used Dispatch for anything you want to keep, the export window is open but undated.<br><b>Action:</b> Open Claude Desktop and export Dispatch data now if you used it. Otherwise ignore.<br><b>Take:</b> Retire-without-date warnings are easy to miss; do it today or write it off.<br><b>Your plans:</b> Claude Max: affected if you used Dispatch.</p><div class="sources"><a class="src" href="https://releasebot.io/updates/anthropic" target="_blank" rel="noopener">Releasebot: Anthropic<span class="src-date">11.12.2026</span></a></div></div></article></section><section class="lab" id="models" style="--c:#2f6ddb;--ctint:#2f6ddb1a"><div class="lab-head"><span class="lab-dot"></span><span class="lab-name">Other models: usable in Germany?</span><span class="lab-count">1 item</span></div><article class="item" id="models-01"><div class="inum">01</div><div><div class="irow"><span class="tag">Model</span></div><h3>OpenAI GPT-6.3 Astra: same API price, 24-hour persistent mode in Codex</h3><p class="lede">GPT-6.3 Astra launched on 11 December for ChatGPT Plus, Pro, Business, Edu and Enterprise; German and EU status is not confirmed, and an OpenRouter listing shows no EU-regional routing.</p><p class="detail">API model ID gpt-6.3-astra at $8 per million input and $40 per million output tokens (cached input $0.40), unchanged from GPT-6.2 Astra; no EUR price. Persistent mode in Codex and the Responses API lets the model work on one request for hours or over a day. Plus, Pro and Business get three times the Astra usage of GPT-6.2. OpenAI says it costs $4.40 per task on Terminal-Bench 4.1 against $49.98 for Claude Fable 5.2, a vendor claim. No open weights, so cloud only.<br><b>Why it matters:</b> It is the direct competitor to Claude Code, and the price claim, if it holds, changes the cost picture for long agent runs. For client work, EU data processing is the open question.<br><b>Action:</b> Do not switch. If a client asks, check data residency before recommending it; if curious, run one long task in Codex on a free trial or work account and compare cost with Claude Code.<br><b>Take:</b> Vendor benchmark cost numbers are marketing until you reproduce them. Persistent mode is the interesting part; unattended day-long runs are also how you get a large bill.<br><b>Your plans:</b> Claude Max, Google AI Pro, Microsoft 365 Family: not included. Needs ChatGPT Plus or higher, or the paid API.</p><div class="sources"><a class="src" href="https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/" target="_blank" rel="noopener">9to5Mac<span class="src-date">11.12.2026</span></a></div></div></article></section><section class="lab" id="work" style="--c:#b7841f;--ctint:#b7841f1a"><div class="lab-head"><span class="lab-dot"></span><span class="lab-name">Work &amp; consulting</span><span class="lab-count">1 item</span></div><article class="item" id="work-01"><div class="inum">01</div><div><div class="irow"><span class="tag">Compliance</span></div><h3>Claude Compliance API can now delete projects and their files</h3><p class="lede">The Claude Developer Platform Compliance API can delete projects and their files in the new projects experience (11 December); no German restriction is listed.</p><p class="detail">Deleting a project also deletes its remote sessions, so anything that must be kept has to be exported first. The notes do not say whether deletion is final or soft.<br><b>Why it matters:</b> Deletion is what works councils and data protection officers ask for first when an Enterprise rollout is planned, and Sopra is introducing Claude Enterprise.<br><b>Action:</b> Add it to the retention and deletion checklist for Claude Enterprise clients; test on a throwaway project before promising anything.<br><b>Take:</b> A small line in release notes, but a genuine checkbox for GDPR conversations. Verify the behaviour yourself.<br><b>Your plans:</b> Enterprise and API only; not in Claude Max.</p><div class="sources"><a class="src" href="https://releasebot.io/updates/anthropic" target="_blank" rel="noopener">Releasebot: Anthropic<span class="src-date">11.12.2026</span></a></div></div></article></section>
+<footer><a class="prev-link" href="archiv/2026-12-11-fri.html">← Previous issue · Fri 11 Dec</a><div class="meta-foot">Written by a weekly Claude routine for one reader in Germany.<br>Every item rests on a dated source from that week. No source, no item.<br>Generated: 15.12.2026, 06:38</div></footer>
+</main>
+<script>
+(function(){
+  var bar=document.getElementById('topbar');
+  var sentinel=document.createElement('div');
+  bar.parentNode.insertBefore(sentinel,bar);
+  new IntersectionObserver(function(e){bar.classList.toggle('stuck',!e[0].isIntersecting);}).observe(sentinel);
+  var chips={};document.querySelectorAll('[data-chip]').forEach(function(c){chips[c.getAttribute('data-chip')]=c;});
+  var secs=document.querySelectorAll('section.lab');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ var id=en.target.id; Object.keys(chips).forEach(function(k){chips[k].classList.toggle('active',k===id);}); } });
+  },{rootMargin:'-45% 0px -50% 0px',threshold:0});
+  secs.forEach(function(s){io.observe(s);});
+})();
+</script>
+</body>
+</html>
